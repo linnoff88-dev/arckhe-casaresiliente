@@ -1,0 +1,127 @@
+{
+  "estilo": "Fotografia cinematográfica realista, luz neutra (sem tom amarelado), Brasil (casas de alvenaria brasileiras, telha cerâmica, vegetação brasileira). NENHUM texto, letra, número, placa legível ou logo na imagem. Fenômeno natural sempre realista, nunca desenho cartoon. Composição limpa, um assunto principal.",
+  "estilo_produto": "Foto de lançamento de produto, estúdio escuro, luz de recorte neutra, acabamento industrial premium (preto fosco com faixa amarela #FACC15), sensação de produto real. NENHUM texto, letra, número ou logo na imagem.",
+  "estilo_corte": "Ilustração técnica em corte (cutaway), metade realista metade prancha de engenharia com linhas brancas finas sobre fundo escuro, destaque da parte protegida em amarelo #FACC15, setas de força. NENHUM texto, letra, número ou cota escrita na imagem.",
+  "cenas": {
+    "hero-noite": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Noite de tempestade numa rua de cidade do interior do Sul do Brasil: chuva forte, vento curvando as árvores, um raio ao longe, uma casa com a luz acesa na janela e uma família vista de longe pela janela, atenta. Clima de tensão, não de terror."
+    },
+    "risco-enchente": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Bairro residencial brasileiro inundado até o meio das janelas, água barrenta, telhados à vista, um barco de resgate com bombeiros ao longe. Vista de cima de um telhado."
+    },
+    "risco-enxurrada": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Enxurrada violenta descendo uma rua em ladeira de cidade serrana brasileira, água marrom com galhos e um carro sendo arrastado, casas nas laterais."
+    },
+    "risco-deslizamento": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Encosta de morro brasileiro com uma cicatriz de deslizamento de terra recente, terra vermelha exposta, casas no pé da encosta parcialmente soterradas, árvores tombadas."
+    },
+    "risco-lama": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Corrida de lama e detritos que desceu de uma serra coberta de mata atlântica até um bairro litorâneo: lama espessa com pedras grandes e troncos atravessando ruas e casas destruídas."
+    },
+    "risco-vento": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Microexplosão: telhado de uma casa brasileira sendo arrancado pelo vento, telhas voando, árvore grande caindo sobre a rua, chuva horizontal, céu escuro baixo."
+    },
+    "risco-tornado": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Tornado realista em funil escuro tocando o solo sobre campos e uma pequena cidade do interior do Paraná, detritos girando na base, céu esverdeado."
+    },
+    "risco-granizo": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Chuva de granizo grande (pedras do tamanho de bolas de golfe) sobre um quintal brasileiro, telhas de fibrocimento furadas, carro com o vidro quebrado, chão branco de gelo."
+    },
+    "caixa-hero": {
+      "tipo": "produto",
+      "formato": "16:9",
+      "cena": "Uma caixa de sobrevivência robusta, preta fosca com faixa amarela, fechada, sobre pedestal molhado, gotas de chuva no ar, atrás uma janela grande com tempestade lá fora."
+    },
+    "caixa-explodida": {
+      "tipo": "produto",
+      "formato": "16:9",
+      "cena": "Vista explodida de uma caixa de sobrevivência preta com faixa amarela aberta no centro e, flutuando organizados em volta, os itens: galões de água, comida em embalagens, rádio de manivela, lanterna, capacete, kit de primeiros socorros, power bank, apito, saco estanque com documentos, luvas, cobertor térmico. Fundo escuro limpo."
+    },
+    "caixa-versoes": {
+      "tipo": "produto",
+      "formato": "16:9",
+      "cena": "Quatro produtos da mesma linha lado a lado em estúdio escuro, todos preto fosco com faixa amarela: uma mochila de fuga, uma caixa média de casa, uma caixa estanque com colete salva-vidas laranja preso por fora, uma caixa com capacete e lona dobrada por cima."
+    },
+    "bunker-corte": {
+      "tipo": "corte",
+      "formato": "16:9",
+      "cena": "Casa brasileira térrea em corte, com um tornado chegando ao fundo (sem água no chão). No centro da casa, um banheiro/closet de concreto armado com porta de aço, destacado em amarelo, com uma família de quatro abrigada dentro; setas mostrando ancoragem na fundação própria e paredes grossas. O resto da casa com telhado sendo levantado pelo vento."
+    },
+    "bunker-elevado": {
+      "tipo": "corte",
+      "formato": "16:9",
+      "cena": "Casa brasileira de dois níveis em corte, com o térreo inundado por água barrenta; no andar de cima um cômodo de concreto reforçado destacado em amarelo, com a família dentro, escada interna e uma janela-escotilha de saída para o telhado onde um barco de resgate se aproxima."
+    },
+    "bunker-quintal": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Quintal de uma casa brasileira com um pequeno abrigo de concreto aparente semienterrado em terreno alto, porta de aço pesada aberta, degraus, gramado bem cuidado, dia nublado. Parece uma obra real e caprichada."
+    },
+    "cofre-entrega": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Um caminhão munck descarregando uma cápsula de aço retangular cinza-grafite com porta pesada e faixa amarela na garagem de uma casa brasileira; dois técnicos de uniforme guiando; vizinhos olhando."
+    },
+    "cofre-escombros": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Manhã calma e nublada depois de um forte temporal: no quintal de uma casa brasileira há telhas caídas, galhos e madeiras espalhados. No centro, de pé e intacta, uma cápsula de aço RETANGULAR como um contêiner pequeno, cinza-grafite, cantos retos, porta pesada aberta com faixa amarela horizontal. Uma família tranquila e aliviada (pai, mãe, duas crianças) sai dela de mãos dadas. Clima de alívio e esperança. Nada cilíndrico."
+    },
+    "cofre-interior": {
+      "tipo": "corte",
+      "formato": "16:9",
+      "cena": "Interior de uma cápsula de aço de abrigo em corte: bancos rebatíveis para quatro pessoas, prateleira com água e a caixa de sobrevivência, rádio, luz de LED, saída de ar protegida em labirinto, ancoragem chumbada no piso de concreto da garagem."
+    },
+    "casa-telhado": {
+      "tipo": "corte",
+      "formato": "16:9",
+      "cena": "Detalhe em corte de telhado de casa brasileira bem amarrado: cintas metálicas e conectores ligando caibros e terças à viga de concreto da parede, e a parede chumbada na fundação; setas amarelas mostrando o caminho da força do vento até o chão."
+    },
+    "casa-elevada": {
+      "tipo": "foto",
+      "formato": "16:9",
+      "cena": "Casa brasileira moderna e bonita construída sobre pilotis de concreto, 2,5 metros acima do chão, numa área de várzea perto de um rio, com escada externa, garagem aberta embaixo, marca d'água antiga nos pilares mostrando onde a última cheia chegou."
+    },
+    "central": {
+      "tipo": "produto",
+      "formato": "16:9",
+      "cena": "Aparelho de alerta doméstico montado na parede de um corredor à noite: caixa preta fosca com faixa amarela, luz de emergência acesa, alto-falante, pequena bateria; ao lado, na janela, a chuva forte. No chão perto da porta, um pequeno sensor de nível de água."
+    },
+    "quem-familia": {
+      "tipo": "foto",
+      "formato": "3:2",
+      "cena": "Família brasileira (pai, mãe, filho adolescente e avó) na cozinha à noite olhando juntos o celular com um alerta, chuva na janela."
+    },
+    "quem-construtor": {
+      "tipo": "foto",
+      "formato": "3:2",
+      "cena": "Engenheira civil e mestre de obras brasileiros numa obra de casa, olhando uma prancha de projeto e apontando para paredes de concreto armado de um cômodo reforçado."
+    },
+    "quem-empreendedor": {
+      "tipo": "foto",
+      "formato": "3:2",
+      "cena": "Empreendedor brasileiro numa pequena oficina organizada montando caixas de sobrevivência pretas com faixa amarela numa bancada, prateleiras com itens."
+    },
+    "quem-rural": {
+      "tipo": "foto",
+      "formato": "3:2",
+      "cena": "Produtora rural brasileira na frente da sua casa de sítio, com céu de tempestade chegando sobre a plantação ao fundo, olhando para o céu."
+    }
+  }
+}

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Casa Resiliente: a casa pode cair, a sua família não — uma tese para o Brasil</title>
+<meta content="Enchente, enxurrada, deslizamento, lama, vendaval, microexplosão e tornado: como descobrir o risco da sua casa, como se proteger de cada um e como seriam a Caixa, o Bunker e o Cofre de sobrevivência no Brasil. Uma tese aberta de soluções e de negócio." name="description"/>
+<meta content="Casa Resiliente: a casa caiu, você não" property="og:title"/>
+<meta content="O Brasil mudou. Como seria proteger a sua família de enchente, lama, vendaval e tornado: uma tese de soluções e de negócio." property="og:description"/>
+<meta content="https://inematds.github.io/casaresiliente/guia/assets/banner.jpg" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://inematds.github.io/casaresiliente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/casaresiliente/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/casaresiliente/guia/es/" hreflang="es" rel="alternate"/>
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A; --mid:#f5b971;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426; --mid:#9a5b08;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light nav{background:rgba(246,247,249,.85)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  img{max-width:100%}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut);white-space:nowrap} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:1rem}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:1360px){nav .links a.opt{display:none}}
+  @media(max-width:900px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.16),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center;padding:64px 22px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot}.f1{grid-area:f1}.f2{grid-area:f2}
+  .hero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:800;letter-spacing:-.025em;margin-top:.4em}
+  .hero p.lead{font-size:1.15rem;color:var(--mut);margin:0 0 1.6em;max-width:46ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;height:auto;display:block}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";padding:40px 22px}}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:76ch;margin:.55em 0 0}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em;margin-top:.3em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:68ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.95rem;margin:0}
+  .card p+p{margin-top:.6em}
+  .card ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:.95rem}.card li{margin:5px 0}
+  .card .img,.quem-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 14px;display:block;border:1px solid var(--line)}
+  .quem-img{aspect-ratio:3/2}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+  @media(max-width:900px){.stats{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.stats{grid-template-columns:1fr}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .stat b{display:block;font:800 clamp(1.8rem,4vw,2.5rem)/1.05 Sora,sans-serif;letter-spacing:-.02em;color:var(--amb)}
+  body.light .stat b{color:var(--txt)}
+  .stat span{display:block;color:var(--mut);font-size:.93rem;margin-top:.5em}
+  .fonte{font-size:.86rem;color:var(--mut);margin-top:14px;max-width:90ch}
+  /* foto grande com legenda */
+  .big{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .big img{width:100%;display:block}
+  .big figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,rgba(8,8,12,.92));color:#f1f1f4;font-size:.95rem}
+  .big figcaption b{font-family:Sora;color:#FACC15}
+  .selo{position:absolute;top:14px;left:14px;background:#FACC15;color:#1a1206;font:800 .72rem Sora;letter-spacing:.16em;padding:.35em .75em;border-radius:6px;z-index:2}
+  .rel{position:relative}
+  /* riscos */
+  .risco .tags{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 .4em}
+  .tag{font:600 .74rem Sora;letter-spacing:.04em;border-radius:999px;padding:.2em .7em;border:1px solid var(--line);background:var(--bg2);color:var(--txt)}
+  .tag.sim{border-color:var(--ok);color:var(--ok)} .tag.parte{border-color:var(--mid);color:var(--mid)} .tag.nao{border-color:var(--bad);color:var(--bad)}
+  /* escada */
+  .escada{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;align-items:end}
+  .degrau{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:14px 14px 0 0;position:relative}
+  .degrau:nth-child(1){min-height:300px;border-top:4px solid var(--fill)} .degrau:nth-child(2){min-height:250px} .degrau:nth-child(3){min-height:200px} .degrau:nth-child(4){min-height:160px}
+  .degrau .n{font:800 2rem Sora;color:var(--amb)}
+  .degrau h3{font-size:1.05rem;margin:.2em 0 .4em}
+  .degrau p{color:var(--mut);font-size:.92rem;margin:0}
+  @media(max-width:760px){.escada{grid-template-columns:1fr}.degrau{min-height:0!important;border-radius:14px;margin-bottom:10px}}
+  .alerta{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:22px 24px;margin-top:22px}
+  body.light .alerta{border-color:#EAB308}
+  .alerta h3{font-size:1.2rem;margin-bottom:.4em}
+  .alerta p{margin:.4em 0;max-width:80ch}
+  /* lançamento */
+  .lanc{background:var(--bg2)}
+  .lanc .kick{font:800 .8rem Sora;letter-spacing:.22em;color:var(--amb);text-transform:uppercase}
+  .lanc h2{font-size:clamp(1.9rem,5vw,3rem)}
+  .spec{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+  @media(max-width:820px){.spec{grid-template-columns:1fr 1fr}}
+  .spec div{border-top:2px solid var(--fill);padding-top:10px}
+  .spec b{display:block;font:800 1.25rem Sora}
+  .spec span{color:var(--mut);font-size:.9rem}
+  .steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}
+  .steps li{position:relative;padding:0 0 18px 50px;counter-increment:s}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 1rem/34px Sora;text-align:center}
+  .steps b{font-family:Sora}
+  .steps span{display:block;color:var(--mut);font-size:.94rem}
+  .tbl{width:100%;border-collapse:collapse;font-size:.93rem}
+  .tbl th,.tbl td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  .tbl th{font-family:Sora;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+  .tbl td:first-child{font-weight:600}
+  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);margin-top:18px}
+  @media(max-width:640px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:8px 0} .tbl td{display:block;border:none;padding:3px 14px}}
+  .linha{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  @media(max-width:700px){.linha{grid-template-columns:1fr}}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{padding:0 0 14px 22px;border-left:2px solid var(--line);position:relative;font-size:.94rem;color:var(--mut)}
+  .tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--fill)}
+  .tl li b{color:var(--txt);font-family:Sora;display:block}
+  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font:.88rem/1.6 "JetBrains Mono",monospace;color:#d6d6e0;margin:.4em 0 0;white-space:pre-wrap}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
+  .fecho{font:800 clamp(1.5rem,3.6vw,2.3rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;max-width:24ch}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top"><span class="emoji">🏠</span> Casa Resiliente</a>
+<span class="sep">|</span>
+<span class="clubpro">
+<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<span class="sep">-</span>
+<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+</span>
+<div class="links">
+<a class="sec" href="#brasil">O Brasil mudou</a>
+<a class="sec" href="#risco">Seu risco</a>
+<a class="sec opt" href="#escada">A escada</a>
+<a class="sec" href="#caixa">A Caixa</a>
+<a class="sec" href="#bunker">O Bunker</a>
+<a class="sec" href="#cofre">O Cofre</a>
+<a class="sec opt" href="#negocio">O negócio</a>
+<span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/casaresiliente" rel="noopener" target="_blank">GitHub</a>
+</div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="glow"></div>
+<div class="wrap">
+<div class="h-top"><span class="chip">Uma tese do INEMA · conceitos, não produtos à venda</span>
+<h1>A casa pode cair. A sua família, não. Conheça a <span class="amb">Casa Resiliente</span></h1></div>
+<figure class="f1"><img alt="Casa em corte com tornado chegando e a família abrigada num banheiro de concreto no centro da casa" src="assets/img/bunker-corte.jpg"/></figure>
+<div class="h-bot"><p class="lead">Você sabe qual desastre ameaça a sua casa? Enchente, enxurrada, deslizamento, lama, vendaval ou tornado: cada um pede uma proteção diferente, e a errada pode matar. Aqui você descobre o seu risco e vê como seriam a Caixa, o Bunker e o Cofre que ainda não existem no Brasil.</p>
+<div class="cta">
+<a class="btn" href="#risco">Descobrir o meu risco</a>
+<a class="btn ghost" href="#caixa">Ver os 3 lançamentos</a>
+</div></div>
+<figure class="f2"><img alt="Casa destruída por tornado e a família saindo intacta de um cômodo de concreto: a casa caiu, você não" src="assets/banner.jpg"/></figure>
+</div>
+</header>
+
+<main>
+<section class="resumo" id="resumo"><div class="wrap">
+<span class="chip">Em uma frase</span>
+<p><strong>As nossas casas não foram feitas para o clima que chegou.</strong> A Casa Resiliente é uma tese aberta e gratuita: um guia para você descobrir que tipo de desastre ameaça o lugar onde mora e o que protege de verdade contra cada um. Ela também imagina como seriam no Brasil três soluções que já existem lá fora: uma caixa de sobrevivência, um cômodo-abrigo dentro de casa e um cofre de aço pré-fabricado. É para famílias, construtores e quem quer empreender. Não vendemos nada: as imagens de produto são <strong>conceitos</strong>, e obra de verdade pede engenheiro com ART (a Anotação de Responsabilidade Técnica, o documento em que o engenheiro assina a obra). Para ler, não precisa de nada.</p>
+</div></section>
+
+<section id="brasil"><div class="wrap">
+<span class="chip">O Brasil mudou</span>
+<h2>Em quatro anos, o país viu <span class="amb">de tudo</span></h2>
+<p class="sub">Enchente que cobre cidades inteiras, morro que desce, lama que atravessa bairros e tornado de verdade no Sul. Não é um risco só. É um mapa de riscos.</p>
+<div class="stats">
+<div class="stat"><b>184</b><span>mortos nas enchentes do Rio Grande do Sul de 2024, com mais de 2,3 milhões de pessoas afetadas.</span></div>
+<div class="stat"><b>233</b><span>mortos em Petrópolis (RJ) em fevereiro de 2022, a maioria em deslizamentos.</span></div>
+<div class="stat"><b>683 mm</b><span>de chuva em cerca de 24 horas no litoral norte de SP em 2023. São Sebastião teve 64 mortos.</span></div>
+<div class="stat"><b>F4</b><span>foi a classificação final do tornado que destruiu Rio Bonito do Iguaçu (PR) em 7/11/2025: 6 mortos e mais de 400 feridos.</span></div>
+</div>
+<div class="grid g2" style="margin-top:22px">
+<figure class="big" style="margin:0"><img alt="Bairro inundado até as janelas, barco de resgate ao longe" loading="lazy" src="assets/img/risco-enchente.jpg"/><figcaption><b>Enchente:</b> a água sobe em dias e cobre o térreo inteiro.</figcaption></figure>
+<figure class="big" style="margin:0"><img alt="Tornado em funil tocando o solo sobre uma pequena cidade" loading="lazy" src="assets/img/risco-tornado.jpg"/><figcaption><b>Tornado:</b> minutos de aviso; nos mais fortes, vento de mais de 300 km/h.</figcaption></figure>
+</div>
+<div class="stats">
+<div class="stat"><b>4,6 mi</b><span>de pessoas vivem em áreas de risco alto ou muito alto já mapeadas pelo Serviço Geológico do Brasil (fev/2026).</span></div>
+<div class="stat"><b>1.803</b><span>municípios já têm esse mapa de áreas de risco feito pelo SGB.</span></div>
+<div class="stat"><b>77,8 mi</b><span>de raios por ano, em média, segundo o INPE. O Brasil é o país com mais raios do mundo.</span></div>
+<div class="stat"><b>51+</b><span>mortos no ciclone extratropical de setembro de 2023 no Vale do Taquari (RS).</span></div>
+</div>
+<p class="fonte">Fontes: Defesa Civil do RS (balanços de 2024 e 2025); Agência Brasil (Petrópolis); Agência FAPESP e Cemaden (litoral norte de SP); Simepar, laudo final de 26/11/2025 (Rio Bonito do Iguaçu); painel do SGB citado pelo Portal Amazônia (fev/2026); INPE (raios); Defesa Civil do RS (ciclone, balanço de 5/10/2023).</p>
+</div></section>
+
+<section id="video"><div class="wrap">
+<span class="chip">Em vídeo</span>
+<h2>Vídeo em produção</h2>
+<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+<p class="sub">O vídeo desta tese está em produção e entra aqui quando for publicado. Enquanto isso, o primeiro passo está logo abaixo: <a href="#risco">descobrir o risco da sua casa</a>.</p>
+</div></section>
+
+<section id="escada"><div class="wrap">
+<span class="chip">O método</span>
+<h2>A escada de proteção: <span class="amb">a ordem que salva vidas</span></h2>
+<p class="sub">Toda proteção, para qualquer desastre, cabe em quatro degraus. Quanto mais alto o degrau, mais vidas ele salva. Comece sempre de cima.</p>
+<div class="escada">
+<div class="degrau"><div class="n">1</div><h3>Não estar lá</h3><p>Onde a casa fica. Contra lama e enxurrada forte, é a única proteção que funciona. Nenhuma obra segura um morro que desce.</p></div>
+<div class="degrau"><div class="n">2</div><h3>Sair a tempo</h3><p>Alerta no celular, rota de fuga combinada, mochila pronta na porta. A maioria das vidas se salva aqui.</p></div>
+<div class="degrau"><div class="n">3</div><h3>Aguentar</h3><p>Telhado amarrado, cômodo-abrigo, barreira na porta. Funciona contra vento, granizo e alagamento.</p></div>
+<div class="degrau"><div class="n">4</div><h3>Voltar ao normal</h3><p>Água, comida, documentos salvos, reconstrução melhor. É o que separa um dia ruim de um ano perdido.</p></div>
+</div>
+<div class="alerta">
+<h3>⚠️ O paradoxo: o melhor abrigo contra tornado é uma armadilha na enchente</h3>
+<p>O abrigo contra vento fica no ponto mais baixo e fechado da casa. Na enchente, esse é justamente o lugar que enche primeiro. Por isso a primeira pergunta nunca é "que abrigo eu construo?", e sim <strong>"qual é o meu risco?"</strong>. Onde enche, o abrigo sobe para o alto. Onde o morro desce, a resposta é sair.</p>
+</div>
+</div></section>
+
+<section id="risco"><div class="wrap">
+<span class="chip">Seu risco</span>
+<h2>Qual desastre <span class="amb">mora perto de você?</span></h2>
+<p class="sub">Cada risco dá um tempo de aviso diferente e tem uma resposta diferente. A etiqueta mostra se uma obra resolve.</p>
+<div class="grid g3">
+<div class="card risco"><img alt="Bairro inundado até as janelas" class="img" loading="lazy" src="assets/img/risco-enchente.jpg"/><h3>🌊 Enchente de rio</h3><div class="tags"><span class="tag">aviso: dias</span><span class="tag parte">obra: em parte</span></div><p>O rio sobe devagar e cobre bairros inteiros. Mata quem fica para trás. Protege: sair cedo, casa elevada, tomadas e quadro de luz no alto.</p></div>
+<div class="card risco"><img alt="Enxurrada arrastando um carro numa ladeira" class="img" loading="lazy" src="assets/img/risco-enxurrada.jpg"/><h3>🌀 Enxurrada</h3><div class="tags"><span class="tag">aviso: minutos a horas</span><span class="tag nao">obra: quase nada</span></div><p>A água desce com força pelo fundo do vale e pelas ruas em ladeira. Mata quem tenta atravessar. Protege: não morar no caminho da água e nunca cruzar correnteza.</p></div>
+<div class="card risco"><img alt="Encosta com cicatriz de deslizamento e casas soterradas" class="img" loading="lazy" src="assets/img/risco-deslizamento.jpg"/><h3>⛰️ Deslizamento</h3><div class="tags"><span class="tag">aviso: horas de chuva</span><span class="tag parte">obra: às vezes</span></div><p>Depois de dias de chuva, o morro cede. Dá sinais: trincas, árvore torta, água brotando. Protege: drenagem, nunca cortar o barranco, e sair a tempo. A hora de sair: alerta da Defesa Civil, chuva forte por horas seguidas, estalos no chão ou nas paredes, portas e janelas que começam a emperrar, água barrenta brotando do morro.</p></div>
+<div class="card risco"><img alt="Corrida de lama com pedras e troncos atravessando um bairro" class="img" loading="lazy" src="assets/img/risco-lama.jpg"/><h3>🟤 Corrida de lama</h3><div class="tags"><span class="tag">aviso: minutos</span><span class="tag nao">obra: não</span></div><p>Lama, pedras e troncos descem da serra como um rio sólido. Aconteceu no litoral norte de SP e em Petrópolis. Protege: o lugar onde você mora e sair antes.</p></div>
+<div class="card risco"><img alt="Telhado sendo arrancado pelo vento" class="img" loading="lazy" src="assets/img/risco-vento.jpg"/><h3>💨 Vendaval e microexplosão</h3><div class="tags"><span class="tag">aviso: minutos ou nenhum</span><span class="tag sim">obra: sim</span></div><p>Uma coluna de ar desce da nuvem e se espalha no chão. O Inmet já mediu rajada de 126 km/h em Chapecó. Protege: telhado amarrado até a fundação.</p></div>
+<div class="card risco"><img alt="Tornado tocando o solo" class="img" loading="lazy" src="assets/img/risco-tornado.jpg"/><h3>🌪️ Tornado</h3><div class="tags"><span class="tag">aviso: minutos</span><span class="tag sim">obra: sim</span></div><p>Funil que gira e arremessa telhas, madeira e carros. O corredor brasileiro vai do Sul ao oeste de SP e ao MS. Protege: cômodo-abrigo de concreto. <strong>Sem abrigo, hoje:</strong> vá para o banheiro ou corredor no meio da casa, no térreo (se ali não alagar), longe das janelas; abaixe-se, cubra-se com um colchão e proteja a cabeça e o pescoço.</p></div>
+<div class="card risco"><img alt="Granizo grande furando telhas e quebrando o vidro de um carro" class="img" loading="lazy" src="assets/img/risco-granizo.jpg"/><h3>🧊 Granizo</h3><div class="tags"><span class="tag">aviso: minutos</span><span class="tag sim">obra: sim</span></div><p>Pedras de gelo furam telha fina e quebram vidros. Protege: entrar e ficar longe de janelas e claraboias; na casa, telha mais resistente, tela e carro coberto.</p></div>
+<div class="card risco"><h3>⚡ Raio e 🌀 ciclone</h3><div class="tags"><span class="tag">raio: segundos · ciclone: dias</span><span class="tag sim">obra: sim</span></div><p>Raio: para-raios (o sistema de proteção da norma NBR 5419) e a regra "ouviu trovão, entre". Ciclone: telhado amarrado e nada solto no quintal.</p></div>
+<div class="card risco"><h3>🌊 Ressaca do mar</h3><div class="tags"><span class="tag">aviso: dias</span><span class="tag parte">obra: pouco</span></div><p>Ondas avançam sobre a orla. Protege: a distância do mar e sair quando houver alerta.</p></div>
+</div>
+
+<div class="alerta">
+<h3>⏱️ E a tempestade que chega sem aviso, ou em cima da hora?</h3>
+<p>A previsão do tempo fala do dia. O alerta que salva fala dos próximos minutos. Três coisas valem ouro:</p>
+<p><strong>1. O alerta da Defesa Civil no celular.</strong> Ele toca mesmo no silencioso, nos aparelhos com 4G mais recentes. Para garantir, mande o seu CEP por SMS para <strong>40199</strong>: é grátis, e você passa a receber por mensagem os avisos de chuva forte, vendaval e enchente da sua área.<br/>
+<strong>2. Os sinais do céu.</strong> Nuvem baixa em forma de prateleira, vento frio de repente, céu escurecendo rápido, granizo: são minutos de aviso. Entre e vá para o cômodo mais protegido.<br/>
+<strong>3. O combinado.</strong> Cada um da casa sabe, sem perguntar, para onde vai: o cômodo do vento ou o andar de cima da água.</p>
+</div>
+
+<h3 style="margin:36px 0 8px;font-size:1.35rem" id="comecar">Descubra o seu risco em 5 passos</h3>
+<ol class="steps">
+<li><b>Olhe o mapa oficial.</b><span>O Serviço Geológico do Brasil (SGB) tem o mapa das ruas em risco de deslizamento e enchente de 1.803 municípios (o nome técnico é "setorização de risco"). Abra a <a href="https://www.sgb.gov.br/produtos-por-estado-cartografia-de-riscos-geologicos" rel="noopener" target="_blank">lista por estado</a> ou o <a href="https://geoportal.sgb.gov.br/desastres/" rel="noopener" target="_blank">mapa interativo</a>, ou peça na Defesa Civil da sua cidade.</span></li>
+<li><b>Veja o que já aconteceu.</b><span>O <a href="https://atlasdigital.mdr.gov.br/" rel="noopener" target="_blank">Atlas Digital de Desastres no Brasil</a> mostra o histórico de cada município. E converse com os vizinhos mais antigos: eles sabem até onde a água já chegou.</span></li>
+<li><b>Veja se a sua cidade é monitorada.</b><span>O <a href="https://www.gov.br/cemaden/pt-br" rel="noopener" target="_blank">Cemaden</a> (o centro federal de alertas de desastres) acompanha 1.133 municípios. Cadastre o CEP no 40199.</span></li>
+<li><b>Olhe o terreno com outros olhos.</b><span>Barranco cortado atrás da casa, trincas novas, árvore ou poste inclinado, água brotando na encosta, casa no fundo do vale ou no caminho por onde a água desce, distância do rio.</span></li>
+<li><b>Escreva o seu perfil.</b><span>Os 1 a 3 riscos principais da sua casa. É deles que você cuida primeiro, na ordem da escada.</span></li>
+</ol>
+<div class="card" style="margin-top:12px"><h3>🤖 Atalho: peça para uma IA montar o seu perfil de risco</h3><p>Cole o pedido abaixo no ChatGPT, no Claude ou no Gemini, trocando o endereço. Ela pesquisa e monta o perfil com você. Não precisa instalar nada.</p>
+<pre id="pedidoTxt">Quero descobrir o risco de desastre natural da minha casa. Endereço (ou bairro e cidade): [ESCREVA AQUI].
+1. Pesquise se o município tem setorização de áreas de risco do Serviço Geológico do Brasil (SGB) e se o meu bairro aparece nela.
+2. Veja o histórico de desastres do município (Atlas Digital de Desastres e o S2iD, o sistema federal de registro de desastres) e notícias de enchente, enxurrada, deslizamento, corrida de lama, vendaval, granizo e tornado.
+3. Diga se a cidade é monitorada pelo Cemaden.
+4. Me faça perguntas sobre o meu terreno (barranco, rio perto, fundo de vale, trincas, até onde a água já chegou).
+5. Monte o meu perfil: os 1 a 3 riscos principais, o tempo de aviso de cada um e o que fazer, na ordem: não estar lá, sair a tempo, aguentar, voltar ao normal.
+Cite a fonte de cada informação e diga quando não tiver certeza. Lembre que obra estrutural precisa de engenheiro.</pre>
+<p style="margin-top:10px"><button class="btn" id="copiarPedido">Copiar o pedido</button></p></div>
+</div></section>
+
+<section id="quem"><div class="wrap">
+<span class="chip">Para quem</span>
+<h2>O que cada um <span class="amb">leva desta tese</span></h2>
+<div class="grid g4">
+<div class="card"><img alt="Família na cozinha olhando um alerta no celular, chuva na janela" class="quem-img" loading="lazy" src="assets/img/quem-familia.jpg"/><h3>👨‍👩‍👧 Família</h3><p>Saber o risco da casa, o combinado de cada um e o que ter pronto. Sem gastar nada para começar.</p></div>
+<div class="card"><img alt="Engenheira e mestre de obras olhando o projeto de um cômodo reforçado" class="quem-img" loading="lazy" src="assets/img/quem-construtor.jpg"/><h3>👷 Quem constrói</h3><p>Um serviço novo: o cômodo-abrigo, o telhado amarrado e a casa elevada, para obra nova e reforma.</p></div>
+<div class="card"><img alt="Empreendedor montando caixas de sobrevivência numa oficina" class="quem-img" loading="lazy" src="assets/img/quem-empreendedor.jpg"/><h3>🚀 Quem empreende</h3><p>Um mercado que ainda não existe aqui: caixas, cofres, barreiras, alertas e vistoria de risco.</p></div>
+<div class="card"><img alt="Produtora rural olhando a tempestade chegar sobre a plantação" class="quem-img" loading="lazy" src="assets/img/quem-rural.jpg"/><h3>🌾 Quem mora no campo</h3><p>Onde o socorro demora horas, o abrigo próprio, a água e a energia de reserva valem ainda mais.</p></div>
+</div>
+</div></section>
+
+<section class="lanc" id="caixa"><div class="wrap">
+<div class="kick">Lançamento 1 · conceito</div>
+<h2>A <span class="amb">Caixa</span>: 72 horas de vida, numa tampa só</h2>
+<p class="sub">Depois de um desastre, a ajuda pode levar três dias para chegar: estradas cortadas, sem luz, sem sinal. A Caixa é tudo o que a sua família precisa nesse tempo, pronto, num lugar só, e trocado antes de vencer.</p>
+<figure class="big"><span class="selo">CONCEITO</span><img alt="Caixa de sobrevivência preta com faixa amarela sobre um pedestal, tempestade na janela" loading="lazy" src="assets/img/caixa-hero.jpg"/><figcaption><b>A Caixa Casa 72 h.</b> Preta, com faixa amarela, à prova d'água, com alça. Fica perto da porta.</figcaption></figure>
+<div class="spec">
+<div><b>72 h</b><span>para 4 pessoas</span></div>
+<div><b>~4 L</b><span>de água por pessoa por dia, em fardo ao lado da caixa (para 4 pessoas, uns 48 L)</span></div>
+<div><b>0</b><span>tomadas: tudo a pilha, manivela ou bateria</span></div>
+<div><b>1 vez por ano</b><span>a reposição chega em casa</span></div>
+</div>
+<figure class="big"><span class="selo">CONCEITO</span><img alt="Vista explodida da caixa aberta com os itens flutuando em volta" loading="lazy" src="assets/img/caixa-explodida.jpg"/><figcaption><b>O que vem dentro:</b> água, comida, rádio de manivela, lanterna, capacete, primeiros socorros, power bank, apito, luvas, cobertor térmico e o saco estanque dos documentos.</figcaption></figure>
+<h3 style="margin:34px 0 4px;font-size:1.3rem">Quatro versões, uma para cada risco</h3>
+<figure class="big"><span class="selo">CONCEITO</span><img alt="Quatro produtos da mesma linha: mochila, caixa média, caixa com colete e caixa com capacete" loading="lazy" src="assets/img/caixa-versoes.jpg"/></figure>
+<div class="grid g4" style="margin-top:16px">
+<div class="card"><h3>🎒 Mochila de fuga 24 h</h3><p>Para sair correndo: água, lanterna, documentos, remédios, apito, power bank. Fica pendurada na porta.</p></div>
+<div class="card"><h3>📦 Caixa Casa 72 h</h3><p>Para ficar isolado em casa: comida, água, rádio, luz, primeiros socorros e o necessário para os animais.</p></div>
+<div class="card"><h3>🛟 Caixa Enchente</h3><p>Coletes salva-vidas, boia, saco estanque, corda, apito e lanterna à prova d'água.</p></div>
+<div class="card"><h3>🪖 Caixa Vendaval</h3><p>Capacetes, luvas grossas, lona e cinta para cobrir o telhado aberto, pregos e ferramenta.</p></div>
+</div>
+<div class="grid g2" style="margin-top:16px">
+<div class="card"><h3>🏭 Como alguém faria isso de verdade</h3><ul>
+<li><strong>Montar, não fabricar:</strong> todos os itens já são vendidos no Brasil. O produto é a escolha, a caixa e a reposição.</li>
+<li><strong>O dinheiro está na assinatura:</strong> água e comida vencem. Uma vez por ano, o kit de troca chega em casa.</li>
+<li><strong>Itens homologados:</strong> rádio com selo da Anatel, colete aprovado pela Marinha. Remédio controlado não entra.</li>
+<li><strong>Quem compra:</strong> famílias, condomínios, empresas para os funcionários, prefeituras e seguradoras como brinde de apólice.</li>
+</ul></div>
+<div class="card"><h3>💰 Quanto custaria (estimativa nossa)</h3><ul>
+<li>Só o rádio de manivela custa de R$ 205 a R$ 551 em grandes lojas online.</li>
+<li>Uma Caixa Casa 72 h para 4 pessoas ficaria na casa de algumas centenas a pouco mais de mil reais, conforme os itens.</li>
+<li>A mochila de fuga sai mais barata. A Caixa Enchente, com coletes, é a mais cara.</li>
+</ul><p style="margin-top:10px"><strong>Quer montar a sua hoje, sem comprar caixa pronta?</strong> A lista completa está no nosso guia <a href="https://inematds.github.io/caminho-seguro/guia/" rel="noopener" target="_blank">Caminho Seguro</a>.</p></div>
+</div>
+</div></section>
+
+<section class="lanc" id="bunker"><div class="wrap">
+<div class="kick">Lançamento 2 · conceito</div>
+<h2>O <span class="amb">Bunker</span> na sua casa: o seu banheiro pode salvar a sua família</h2>
+<p class="sub">Nos Estados Unidos, o "safe room" (quarto seguro) não fica debaixo da terra. É um cômodo comum, como um banheiro, um closet ou uma despensa, feito de concreto armado, que segura a casa caindo em volta. No dia a dia, é só um banheiro.</p>
+<figure class="big"><span class="selo">CONCEITO</span><img alt="Casa em corte com tornado chegando e a família abrigada num banheiro de concreto no centro" loading="lazy" src="assets/img/bunker-corte.jpg"/><figcaption><b>No centro da casa, longe das paredes de fora.</b> Fundação própria, paredes e laje de concreto armado, porta de aço.</figcaption></figure>
+<h3 style="margin:34px 0 4px;font-size:1.3rem">Como seria a obra, passo a passo</h3>
+<ol class="steps">
+<li><b>Escolher o cômodo certo.</b><span>No térreo, no meio da casa, sem janela, perto dos quartos. Em lugar que NÃO alaga: onde enche, ele vai para o andar de cima.</span></li>
+<li><b>Fundação própria.</b><span>O abrigo não se apoia na casa: tem a sua base de concreto, ancorada no chão, para não ser levantado com o resto.</span></li>
+<li><b>Paredes e teto de concreto armado.</b><span>Concreto com ferragem calculada, inclusive a laje (o teto de concreto), que precisa aguentar o telhado e a parede da casa caindo.</span></li>
+<li><b>A porta, o ponto fraco.</b><span>Ela precisa aguentar pancada de madeira voando como projétil. Aqui não existe porta testada para isso: é a primeira lacuna de negócio.</span></li>
+<li><b>Ar, luz e sinal.</b><span>Saída de ar protegida, luz a bateria, rádio, água e a Caixa 72 h lá dentro.</span></li>
+<li><b>Engenheiro com ART.</b><span>Parede grossa não basta. Quem calcula é o engenheiro estrutural, para o vento da sua região.</span></li>
+</ol>
+<div class="grid g2" style="margin-top:12px">
+<figure class="big" style="margin:0"><span class="selo">CONCEITO</span><img alt="Casa em corte com o térreo inundado e o abrigo no andar de cima" loading="lazy" src="assets/img/bunker-elevado.jpg"/><figcaption><b>Onde enche: o abrigo sobe.</b> Cômodo reforçado no alto, escada por dentro e saída para o resgate pelo telhado.</figcaption></figure>
+<figure class="big" style="margin:0"><span class="selo">CONCEITO</span><img alt="Pequeno abrigo de concreto no quintal com porta de aço aberta" loading="lazy" src="assets/img/bunker-quintal.jpg"/><figcaption><b>Para a casa que já existe:</b> o abrigo de quintal, a poucos passos da porta. Nunca onde a água chega: em área que alaga, ele vira porão.</figcaption></figure>
+</div>
+<div class="alerta">
+<h3>🇺🇸 Lá também era teoria</h3>
+<p>A FEMA (a agência americana de emergências) publicou o primeiro guia de safe room para casas em 1998. Hoje ele é projetado para vento de 250 mph, cerca de <strong>400 km/h</strong>. Em Oklahoma, o programa de subsídio do estado já ajudou a construir mais de <strong>6 mil</strong> abrigos, e o SoonerSafe sorteia até US$ 3 mil por casa. Um abrigo básico lá custa de US$ 3 mil a US$ 10 mil. No Brasil ainda não há norma de abrigo, porta testada nem crédito. É isso que esta tese propõe começar a discutir.</p>
+<p class="fonte">Fontes: FEMA P-320 (2014) e FEMA Safe Room; Oklahoma Emergency Management (SoonerSafe); estimativas de custo da Angi e da State Farm.</p>
+</div>
+</div></section>
+
+<section class="lanc" id="cofre"><div class="wrap">
+<div class="kick">Lançamento 3 · conceito</div>
+<h2>O <span class="amb">Cofre de Sobrevivência</span>: o abrigo que chega pronto de caminhão</h2>
+<p class="sub">Para quem não pode quebrar a casa: uma cápsula de aço feita em fábrica, entregue por caminhão e chumbada no piso da garagem ou numa base no quintal, em um dia. Sem obra, sem pó.</p>
+<figure class="big"><span class="selo">CONCEITO</span><img alt="Caminhão descarregando uma cápsula de aço na garagem de uma casa" loading="lazy" src="assets/img/cofre-entrega.jpg"/><figcaption><b>Instalado em um dia.</b> A cápsula chega pronta e é chumbada na base de concreto da garagem.</figcaption></figure>
+<div class="grid g2" style="margin-top:16px">
+<figure class="big" style="margin:0"><span class="selo">CONCEITO</span><img alt="Interior da cápsula com bancos, água, rádio e luz" loading="lazy" src="assets/img/cofre-interior.jpg"/><figcaption><b>Por dentro:</b> bancos rebatíveis para 4, água, a Caixa 72 h, rádio, luz de LED e saída de ar protegida.</figcaption></figure>
+<figure class="big" style="margin:0"><span class="selo">CONCEITO</span><img alt="Cápsula de aço intacta no quintal depois do temporal, com a família saindo de mãos dadas" loading="lazy" src="assets/img/cofre-escombros.jpg"/><figcaption><b>O dia seguinte.</b> Telhas no chão, galhos por todo lado. O cofre de pé, e a família inteira.</figcaption></figure>
+</div>
+<div class="grid g3" style="margin-top:16px">
+<div class="card"><h3>👨‍👩‍👧 Cofre Família</h3><p>Para 4 a 6 pessoas. Cabe numa vaga de garagem.</p></div>
+<div class="card"><h3>🏢 Cofre Condomínio</h3><p>Para 20 ou mais, no térreo de prédios e escolas, com duas saídas.</p></div>
+<div class="card"><h3>🗄️ A caixa-preta da casa</h3><p>Um cofre pequeno, à prova d'água e de fogo, para documentos, fotos, HD e remédios. O que não se reconstrói.</p></div>
+</div>
+<div class="card" style="margin-top:16px"><h3>🔧 O que falta para existir</h3><ul>
+<li>Projeto e ensaio de impacto seguindo as regras americanas de abrigo (os guias da FEMA e a norma ICC 500, que dizem quanto vento e que pancada ele precisa aguentar), feitos por engenheiro com ART.</li>
+<li>Ancoragem calculada para cada piso: um cofre solto vira projétil.</li>
+<li>Seguro de responsabilidade civil e cuidado com a promessa. Dizer "à prova de tornado" sem ensaio é problema com o Código de Defesa do Consumidor.</li>
+<li>Uso proibido em área que alaga: lá, só abrigo elevado.</li>
+</ul></div>
+</div></section>
+
+<section id="casa"><div class="wrap">
+<span class="chip">Reconstruir melhor</span>
+<h2>A casa que <span class="amb">aguenta</span></h2>
+<p class="sub">Quem vai construir, reformar ou reconstruir depois de um desastre pode, pelo mesmo trabalho, fazer uma casa que resiste. Na maioria dos casos, isso custa pouco a mais.</p>
+<div class="grid g2">
+<div class="card"><img alt="Detalhe em corte de telhado amarrado com cintas até a fundação" class="img" loading="lazy" src="assets/img/casa-telhado.jpg"/><h3>💨 Contra o vento: o telhado amarrado</h3><ul>
+<li>Cintas e conectores de metal levando a força do telhado até a parede e da parede até a fundação.</li>
+<li>Telhado de quatro águas (caindo para os quatro lados) e beiral curto (a aba do telhado que passa da parede): aba longa vira alavanca para o vento.</li>
+<li>Porta de garagem reforçada: quando ela cede, o vento entra e empurra o telhado de dentro para fora.</li>
+<li>Para microexplosão e vendaval, que são os eventos mais comuns, é a medida que mais salva casas pelo dinheiro gasto.</li>
+</ul></div>
+<div class="card"><img alt="Casa moderna construída sobre pilotis acima da marca da última cheia" class="img" loading="lazy" src="assets/img/casa-elevada.jpg"/><h3>🌊 Contra a água: a casa que molha sem estragar</h3><ul>
+<li>Casa sobre pilotis (colunas que deixam a casa no alto), acima da maior cheia conhecida, com garagem aberta embaixo.</li>
+<li>Embaixo, piso e parede que molham e secam: cerâmica e reboco de cimento, nada de gesso.</li>
+<li>Quadro de luz e tomadas no alto; válvula antirretorno no esgoto, para a água não voltar pelo ralo.</li>
+<li>Móveis caros e documentos no andar de cima.</li>
+</ul></div>
+<div class="card"><h3>⛰️ Na encosta</h3><p>Água primeiro: calha, canaleta e drenagem antes de qualquer muro. Nunca cortar o barranco para ganhar quintal. Muro de arrimo só com cálculo. E saber a hora em que a resposta é mudar de lugar.</p></div>
+<div class="card"><h3>🧊 Granizo e ⚡ raio</h3><p>Telha mais grossa no lugar da telha fina, tela nas claraboias, cobertura para o carro. Para-raios conforme a norma NBR 5419 e aterramento bem feito.</p></div>
+</div>
+</div></section>
+
+<section id="central"><div class="wrap">
+<span class="chip">Bônus · conceito</span>
+<h2>A <span class="amb">Central</span>: o alarme que acorda a casa</h2>
+<div class="grid g2" style="align-items:center">
+<figure class="big rel" style="margin:0"><span class="selo">CONCEITO</span><img alt="Aparelho de alerta na parede com luz de emergência acesa e sensor de água no chão" loading="lazy" src="assets/img/central.jpg"/></figure>
+<div>
+<p>Um aparelhinho com bateria própria, feito com placas baratas e abertas, que muita gente já usa em automação (ESP32 ou Raspberry Pi). Ele junta o alerta oficial, um sensor de nível de água no chão e a falta de luz. Às três da manhã, toca a sirene, fala em voz alta e acende a luz de emergência.</p>
+<ul class="mut" style="padding-left:20px">
+<li>Funciona sem internet, com regras simples: a água subiu, toca.</li>
+<li>Manda a localização da família para os contatos, quando houver sinal.</li>
+<li>Limite honesto: nenhum sensor de casa prevê tornado. O alerta oficial vem primeiro.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="negocio"><div class="wrap">
+<span class="chip">A tese de negócio</span>
+<h2>Um mercado que <span class="amb">ainda não existe</span> no Brasil</h2>
+<p class="sub">Nos EUA, o abrigo virou norma, fábrica, subsídio e item de casa. No Brasil, cada linha abaixo é uma empresa esperando para nascer. Os valores são ordens de grandeza estimadas por nós, não pesquisa de mercado.</p>
+<div class="tblwrap"><table class="tbl">
+<thead><tr><th>Produto ou serviço</th><th>Quem compra</th><th>Quanto custaria (estimativa)</th><th>O que falta</th></tr></thead>
+<tbody>
+<tr><td>Caixa de sobrevivência + reposição</td><td>Famílias, condomínios, empresas, prefeituras</td><td>centenas de reais + assinatura</td><td>Marca, logística de validade</td></tr>
+<tr><td>Caixa-preta da casa</td><td>Famílias</td><td>centenas de reais</td><td>Teste de vedação e fogo</td></tr>
+<tr><td>Amarração de telhado</td><td>Donos de casa, reconstrução</td><td>milhares de reais</td><td>Mão de obra treinada, responsável técnico</td></tr>
+<tr><td>Barreira de porta contra água</td><td>Casas e comércio</td><td>centenas a milhares</td><td>Medição na obra, teste</td></tr>
+<tr><td>Central de alerta</td><td>Casas, sítios, empresas</td><td>centenas de reais</td><td>Homologação na Anatel quando transmite</td></tr>
+<tr><td>Cômodo-abrigo integrado</td><td>Obra nova e reforma</td><td>dezenas de milhares</td><td>Norma, porta testada, engenheiro</td></tr>
+<tr><td>Cofre pré-fabricado</td><td>Casas existentes, sítios</td><td>dezenas de milhares</td><td>Ensaio de impacto, seguro, crédito</td></tr>
+<tr><td>Abrigo coletivo</td><td>Condomínios, escolas, prefeituras</td><td>centenas de milhares</td><td>Licitação, projeto, norma</td></tr>
+<tr><td>Vistoria de risco da casa</td><td>Famílias, seguradoras, bancos</td><td>centenas de reais</td><td>Método padrão, engenheiro ou geólogo</td></tr>
+</tbody></table></div>
+<div class="linha">
+<div class="card"><h3>🇺🇸 Como os EUA fizeram</h3><ul class="tl" style="margin-top:12px;padding:0">
+<li><b>1998</b>A FEMA publica o primeiro guia de safe room para casas.</li>
+<li><b>Anos 2000</b>Nasce a norma ICC 500 de abrigos contra tornado e furacão.</li>
+<li><b>Hoje</b>Subsídio público, milhares de abrigos em Oklahoma, fábricas de cápsula e porta testada.</li>
+</ul></div>
+<div class="card"><h3>🇧🇷 Como o Brasil poderia fazer</h3><ul class="tl" style="margin-top:12px;padding:0">
+<li><b>Agora</b>Saber o risco de cada casa e espalhar a Caixa e o telhado amarrado: baratos e imediatos.</li>
+<li><b>Depois</b>Engenharia e universidade testando porta e cômodo-abrigo, rumo a uma norma brasileira.</li>
+<li><b>Por fim</b>Crédito e seguro para quem constrói protegido, e abrigos coletivos onde o risco é maior.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<span class="chip">Perguntas comuns</span>
+<h2>Antes de você <span class="amb">sair construindo</span></h2>
+<div class="grid g2">
+<div class="card"><h3>Vocês vendem a Caixa, o Bunker ou o Cofre?</h3><p>Não. São conceitos para mostrar o que é possível e abrir o debate. A Caixa você pode montar hoje com a lista do Caminho Seguro.</p></div>
+<div class="card"><h3>Posso construir o abrigo sozinho?</h3><p>Não deve. Um abrigo mal calculado dá falsa segurança. Quem dimensiona é o engenheiro estrutural, com ART, olhando o seu terreno.</p></div>
+<div class="card"><h3>E se eu moro em área de enchente E de vendaval?</h3><p>Então o abrigo fica no alto, nunca no térreo nem no porão. Na dúvida, a regra é: contra água, suba; contra vento, fique no meio da casa, longe das janelas.</p></div>
+<div class="card"><h3>Abro as janelas no tornado para aliviar a pressão?</h3><p>Não. É mito, e perde tempo. Vá para o cômodo protegido e cubra a cabeça e o pescoço.</p></div>
+<div class="card"><h3>Posso usar a tese para montar um negócio?</h3><p>Pode: é aberta e grátis. A responsabilidade técnica e legal do que você vender é sua.</p></div>
+<div class="card"><h3>Em emergência, para quem eu ligo?</h3><p>Bombeiros <strong>193</strong>, Defesa Civil <strong>199</strong>. Nunca atravesse água corrente, nem a pé nem de carro.</p></div>
+</div>
+<p class="fecho" style="margin-top:40px">A casa pode cair. <span class="amb">A sua família não precisa cair junto.</span></p>
+<p class="fonte" style="font-size:1rem">E você: se a sirene tocasse hoje às três da manhã, cada um na sua casa saberia para onde ir? Grátis no inema.club, direto na internet.</p>
+</div></section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="pill">Tese aberta e grátis</div><div class="pill">Conceitos, não produtos</div><div class="pill">PT · EN · ES</div>
+<p style="margin-top:18px">Casa Resiliente · uma tese do INEMA · material educativo, não substitui engenheiro nem a Defesa Civil · imagens de produto são conceitos gerados por IA ·
+      <a href="https://github.com/inematds/casaresiliente">inematds/casaresiliente</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+</div>
+</footer>
+<script>
+  (function(){
+    var KEY='casaresiliente-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+    });
+  })();
+  (function(){
+    var bt=document.getElementById('copiarPedido'), tx=document.getElementById('pedidoTxt');
+    if(!bt||!tx) return;
+    var orig=bt.textContent;
+    bt.addEventListener('click',function(){
+      try{ navigator.clipboard.writeText(tx.textContent).then(function(){ bt.textContent='✓'; setTimeout(function(){bt.textContent=orig;},2000); }); }catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>
