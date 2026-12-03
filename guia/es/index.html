@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Casa Resiliente: la casa puede caer, tu familia no — una tesis para Brasil</title>
 <meta content="Inundación, crecida repentina, deslizamiento, lodo, vendaval, microrráfaga y tornado: cómo descubrir el riesgo de tu casa, cómo protegerte de cada uno y cómo serían la Caja, el Búnker y la Caja Fuerte de Supervivencia en Brasil. Una tesis abierta de soluciones y negocios." name="description"/>
 <meta content="Casa Resiliente: la casa cayó, tú no" property="og:title"/>
 <meta content="Brasil cambió. Cómo sería proteger a tu familia de inundaciones, lodo, vendavales y tornados: una tesis de soluciones y negocios." property="og:description"/>
-<meta content="https://inematds.github.io/casaresiliente/guia/assets/banner-es.jpg" property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/assets/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://inematds.github.io/casaresiliente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/casaresiliente/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/casaresiliente/guia/es/" hreflang="es" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/es/" hreflang="es" rel="alternate"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A; --mid:#f5b971;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A; --mid:#f5b971;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426; --mid:#9a5b08;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426; --mid:#9a5b08;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   img{max-width:100%}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
   .mut{color:var(--mut)} .amb{color:var(--amb)}
@@ -43,7 +44,7 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:.92rem}
@@ -52,7 +53,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:1rem}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:1rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1360px){nav .links a.opt{display:none}}
   @media(max-width:900px){nav .links a.sec{display:none}}
@@ -95,8 +96,8 @@
   .big{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
   .big img{width:100%;display:block}
   .big figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,rgba(8,8,12,.92));color:#f1f1f4;font-size:.95rem}
-  .big figcaption b{font-family:Sora;color:#FACC15}
-  .selo{position:absolute;top:14px;left:14px;background:#FACC15;color:#1a1206;font:800 .72rem Sora;letter-spacing:.16em;padding:.35em .75em;border-radius:6px;z-index:2}
+  .big figcaption b{font-family:Sora;color:#6C67BD}
+  .selo{position:absolute;top:14px;left:14px;background:#6C67BD;color:#0a0a14;font:800 .72rem Sora;letter-spacing:.16em;padding:.35em .75em;border-radius:6px;z-index:2}
   .rel{position:relative}
   /* riscos */
   .risco .tags{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 .4em}
@@ -111,7 +112,7 @@
   .degrau p{color:var(--mut);font-size:.92rem;margin:0}
   @media(max-width:760px){.escada{grid-template-columns:1fr}.degrau{min-height:0!important;border-radius:14px;margin-bottom:10px}}
   .alerta{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:22px 24px;margin-top:22px}
-  body.light .alerta{border-color:#EAB308}
+  body.light .alerta{border-color:#6C67BD}
   .alerta h3{font-size:1.2rem;margin-bottom:.4em}
   .alerta p{margin:.4em 0;max-width:80ch}
   /* lançamento */
@@ -125,7 +126,7 @@
   .spec span{color:var(--mut);font-size:.9rem}
   .steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}
   .steps li{position:relative;padding:0 0 18px 50px;counter-increment:s}
-  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 1rem/34px Sora;text-align:center}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 1rem/34px Sora;text-align:center}
   .steps b{font-family:Sora}
   .steps span{display:block;color:var(--mut);font-size:.94rem}
   .tbl{width:100%;border-collapse:collapse;font-size:.93rem}
@@ -151,9 +152,9 @@
 <a class="brand" href="#top"><span class="emoji">🏠</span> Casa Resiliente</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-casaresiliente" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-casaresiliente" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#brasil">Brasil cambió</a>
@@ -165,14 +166,14 @@
 <a class="sec opt" href="#negocio">El negocio</a>
 <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
 <button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
-<a class="btn" href="https://github.com/inematds/casaresiliente" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-casaresiliente" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
-<div class="h-top"><span class="chip">Una tesis de INEMA · conceptos, no productos a la venta</span>
+<div class="h-top"><span class="chip">Una tesis de ARCKHÉ AI · conceptos, no productos a la venta</span>
 <h1>La casa puede caer. Tu familia, no. Conoce <span class="amb">Casa Resiliente</span></h1></div>
 <figure class="f1"><img alt="Casa en corte transversal con un tornado acercándose y la familia refugiada en un baño de concreto en el centro de la casa" src="../assets/img/bunker-corte.jpg"/></figure>
 <div class="h-bot"><p class="lead">¿Sabes qué desastre amenaza tu casa? Inundación, crecida repentina, deslizamiento, lodo, vendaval o tornado: cada uno requiere una protección diferente, y la incorrecta puede matar. Aquí descubres tu riesgo y ves cómo serían la Caja, el Búnker y la Caja Fuerte que todavía no existen en Brasil.</p>
@@ -180,7 +181,7 @@
 <a class="btn" href="#risco">Descubrir mi riesgo</a>
 <a class="btn ghost" href="#caixa">Ver los 3 lanzamientos</a>
 </div></div>
-<figure class="f2"><img alt="Casa destruida por un tornado y la familia saliendo ilesa de una habitación de concreto: la casa cayó, tú no" src="../assets/banner-es.jpg"/></figure>
+<figure class="f2"><img alt="Casa destruida por un tornado y la familia saliendo ilesa de una habitación de concreto: la casa cayó, tú no" src="../assets/../capa/capa.png"/></figure>
 </div>
 </header>
 
@@ -321,7 +322,7 @@ Cita la fuente de cada información y di cuando no tengas certeza. Recuerda que 
 <li>Solo la radio de manivela cuesta entre R$ 205 y R$ 551 en grandes tiendas en línea.</li>
 <li>Una Caja Casa 72 h para 4 personas costaría desde algunos cientos hasta poco más de mil reales, según los artículos.</li>
 <li>La mochila de evacuación cuesta menos. La Caja Inundación, con chalecos, es la más cara.</li>
-</ul><p style="margin-top:10px"><strong>¿Quieres armar la tuya hoy, sin comprar una caja lista?</strong> La lista completa está en nuestra guía <a href="https://inematds.github.io/caminho-seguro/guia/" rel="noopener" target="_blank">Caminho Seguro (en portugués)</a>.</p></div>
+</ul><p style="margin-top:10px"><strong>¿Quieres armar la tuya hoy, sin comprar una caja lista?</strong> La lista completa está en nuestra guía <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" rel="noopener" target="_blank">Caminho Seguro (en portugués)</a>.</p></div>
 </div>
 </div></section>
 
@@ -453,16 +454,16 @@ Cita la fuente de cada información y di cuando no tengas certeza. Recuerda que 
 <div class="card"><h3>En una emergencia, ¿a quién llamo?</h3><p>Bomberos <strong>193</strong>, Defensa Civil <strong>199</strong>. Nunca cruces agua en movimiento, ni a pie ni en auto.</p></div>
 </div>
 <p class="fecho" style="margin-top:40px">La casa puede caer. <span class="amb">Tu familia no tiene por qué caer con ella.</span></p>
-<p class="fonte" style="font-size:1rem">Y tú: si sonara la sirena hoy a las tres de la mañana, ¿cada persona de tu casa sabría adónde ir? Gratis en inema.club, directamente en internet.</p>
+<p class="fonte" style="font-size:1rem">Y tú: si sonara la sirena hoy a las tres de la mañana, ¿cada persona de tu casa sabría adónde ir? Gratis en https://linnoff88-dev.github.io/arckhe-casaresiliente, directamente en internet.</p>
 </div></section>
 </main>
 
 <footer>
 <div class="wrap">
 <div class="pill">Tesis abierta y gratuita</div><div class="pill">Conceptos, no productos</div><div class="pill">PT · EN · ES</div>
-<p style="margin-top:18px">Casa Resiliente · una tesis de INEMA · material educativo, no sustituye a un ingeniero ni a Defensa Civil · las imágenes de producto son conceptos generados por IA ·
-      <a href="https://github.com/inematds/casaresiliente">inematds/casaresiliente</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+<p style="margin-top:18px">Casa Resiliente · una tesis de ARCKHÉ AI · material educativo, no sustituye a un ingeniero ni a Defensa Civil · las imágenes de producto son conceptos generados por IA ·
+      <a href="https://github.com/linnoff88-dev/arckhe-casaresiliente">linnoff88-dev/casaresiliente</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>

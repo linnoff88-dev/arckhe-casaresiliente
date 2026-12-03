@@ -1,6 +1,6 @@
 # Casa Resiliente
 
-[![Casa Resiliente: a casa caiu, você não](guia/assets/banner.jpg)](https://inematds.github.io/casaresiliente/guia/)
+[![Casa Resiliente: a casa caiu, você não](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ As nossas casas não foram feitas para o clima que chegou. A Casa Resiliente é 
 
 ## 📖 A tese
 
-Página completa (PT/EN/ES): **https://inematds.github.io/casaresiliente/guia/**
+Página completa (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/**
 
 1. **O Brasil mudou:** RS 2024, Petrópolis 2022, litoral norte de SP 2023, tornado F4 no Paraná em 2025.
 2. **A escada de proteção:** não estar lá → sair a tempo → aguentar → voltar ao normal.
@@ -38,7 +38,7 @@ Cite a fonte de cada informação e diga quando não tiver certeza. Lembre que o
 - Material educativo. Obra estrutural, arrimo e abrigo pedem engenheiro com ART.
 - A Caixa, o Bunker, o Cofre e a Central são **conceitos**: as imagens foram geradas por IA e não representam produtos certificados.
 - Nenhum sensor caseiro prevê tornado. Em emergência: Bombeiros 193, Defesa Civil 199, alertas pelo SMS 40199.
-- A lista completa para montar a sua caixa hoje está no guia [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/).
+- A lista completa para montar a sua caixa hoje está no guia [Caminho Seguro](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/).
 
 ---
 
@@ -66,9 +66,9 @@ Ver localmente: `python3 -m http.server 8000` na raiz e abrir `http://localhost:
 5. 🤖 Pesquisa dos números com fonte (subagente de pesquisa); só entra o que foi confirmado.
 6. ⚙️ Imagens: `scripts/gerar-imagens.sh` e `scripts/capa-idiomas.sh`.
 7. 🧠 Página PT em `guia/index.html`.
-8. 🤖 Tradução EN/ES pelo tradutor central `inema-traduz`.
+8. 🤖 Tradução EN/ES pelo tradutor central `arckhe-traduz`.
 9. 🤖 Revisor independente; correções.
-10. 🧠 Commit + push (GitHub Pages via Actions), portal (`atualiza-portal`) e Telegram INEMA.TDS (`postar-telegram`).
+10. 🧠 Commit + push (GitHub Pages via Actions), portal (`atualiza-portal`) e Telegram ARCKHÉ AI.TDS (`postar-telegram`).
 11. 🧠 Vídeo da tese; o embed entra no `#video` nos 3 idiomas.
 
 ## Self-learning

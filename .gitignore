@@ -1,7 +1,7 @@
 *.log
-capa/opcoes/*.png
+capa/opcoes/# *.png
 fontes/paginas/
-guia/assets/img/*.png
+guia/assets/img/# *.png
 .shots/
 fontes/
 ANALISE.md

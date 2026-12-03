@@ -59,7 +59,7 @@ Conceito da central ESP32 com bateria: sirene, voz e luz de madrugada, sensor de
 O mercado que ainda não existe no Brasil, em quadro visual: caixas, cômodo seguro integrado, cofre pré-fabricado, abrigo coletivo, amarração de telhado, barreiras, central de alerta, vistoria de risco, abrigo rural. Para cada um: quem compra, ticket estimado, o que falta (norma, ensaio, crédito, seguro). Linha do tempo "como os EUA fizeram" × "como o Brasil poderia fazer".
 
 ### 9. Fecho
-"A casa pode cair. A sua família não precisa cair junto." CTA D20: pergunta de verdade + "grátis no inema.club, direto na internet". O kit 72 h completo aponta para o `caminho-seguro`.
+"A casa pode cair. A sua família não precisa cair junto." CTA D20: pergunta de verdade + "grátis no https://linnoff88-dev.github.io/arckhe-casaresiliente, direto na internet". O kit 72 h completo aponta para o `caminho-seguro`.
 
 ## Imagens (o coração da tese)
 
@@ -71,8 +71,8 @@ O mercado que ainda não existe no Brasil, em quadro visual: caixas, cômodo seg
 
 ## Entrega
 
-- Repositório `inematds/casaresiliente`: tese em `guia/` (PT + `en/` + `es/`), imagens em `guia/assets/img/`, fontes e pesquisa em `pesquisa/`.
-- Portal + post no Telegram (INEMA.IA ou o grupo que o Nei indicar).
+- Repositório `linnoff88-dev/casaresiliente`: tese em `guia/` (PT + `en/` + `es/`), imagens em `guia/assets/img/`, fontes e pesquisa em `pesquisa/`.
+- Portal + post no Telegram (ARCKHÉ AI.IA ou o grupo que o Nei indicar).
 - Vídeo (D21): explicavideo da tese com a capa A no quadro 0; depois shorts dos 3 lançamentos (caixa, bunker, cofre).
 
 ## Fases

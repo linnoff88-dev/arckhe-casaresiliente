@@ -1,6 +1,6 @@
 # Resilient Home
 
-[![Resilient Home: the house fell, you didn’t](guia/assets/banner-en.jpg)](https://inematds.github.io/casaresiliente/guia/en/)
+[![Resilient Home: the house fell, you didn’t](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Our homes weren’t built for the climate we now face. Casa Resiliente is an ope
 
 ## 📖 The thesis
 
-Full page (PT/EN/ES): **https://inematds.github.io/casaresiliente/guia/**
+Full page (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/**
 
 1. **Brazil has changed:** Rio Grande do Sul 2024, Petrópolis 2022, São Paulo’s north coast 2023, F4 tornado in Paraná in 2025.
 2. **The protection ladder:** don’t be there → leave in time → endure → return to normal.
@@ -38,7 +38,7 @@ Cite the source for each piece of information and say when you’re uncertain. R
 - Educational material. Structural work, retaining walls, and shelters require an engineer with ART (Technical Responsibility Record).
 - The Box, the Bunker, the Vault, and the Central are **concepts**: the images were AI-generated and do not represent certified products.
 - No home sensor can predict a tornado. In an emergency: Fire Department 193, Civil Defense 199, alerts by SMS to 40199.
-- The full list for assembling your box today is in the [Safe Path](https://inematds.github.io/caminho-seguro/guia/) guide.
+- The full list for assembling your box today is in the [Safe Path](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/) guide.
 
 ---
 
@@ -66,9 +66,9 @@ View locally: run `python3 -m http.server 8000` from the root and open `http://l
 5. 🤖 Research figures and sources (research subagent); include only what has been confirmed.
 6. ⚙️ Images: `scripts/gerar-imagens.sh` and `scripts/capa-idiomas.sh`.
 7. 🧠 PT page in `guia/index.html`.
-8. 🤖 EN/ES translation using the central translator `inema-traduz`.
+8. 🤖 EN/ES translation using the central translator `arckhe-traduz`.
 9. 🤖 Independent review; corrections.
-10. 🧠 Commit + push (GitHub Pages via Actions), portal (`atualiza-portal`), and INEMA.TDS Telegram (`postar-telegram`).
+10. 🧠 Commit + push (GitHub Pages via Actions), portal (`atualiza-portal`), and ARCKHÉ AI.TDS Telegram (`postar-telegram`).
 11. 🧠 Thesis video; embed goes in `#video` in all 3 languages.
 
 ## Self-learning
