@@ -1,473 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Casa Resiliente: the house may collapse, but your family doesn’t — a case for Brazil</title>
-<meta content="Floods, flash floods, landslides, mudflows, windstorms, downbursts, and tornadoes: how to find out what threatens your home, how to protect yourself from each hazard, and what the Caixa, Bunker, and Survival Safe could look like in Brazil. An open proposal for solutions and business." name="description"/>
-<meta content="Casa Resiliente: the house collapsed, but you didn’t" property="og:title"/>
-<meta content="Brazil has changed. What would it take to protect your family from floods, mud, windstorms, and tornadoes? A proposal for solutions and business." property="og:description"/>
-<meta content="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/assets/../capa/capa.png" property="og:image"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/es/" hreflang="es" rel="alternate"/>
-<style>
-  :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
-    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A; --mid:#f5b971;
-    color-scheme:dark;
-  }
-  body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
-    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426; --mid:#9a5b08;
-    color-scheme:light;
-  }
-  body.light .hero .glow{opacity:.5}
-  body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
-  a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
-  img{max-width:100%}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-  .mut{color:var(--mut)} .amb{color:var(--amb)}
-  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
-  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
-  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
-  nav .brand .emoji{font-size:1.25rem}
-  nav .sep{color:var(--mut);opacity:.45}
-  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
-  nav .links{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:.92rem}
-  nav .links a.sec{color:var(--mut);white-space:nowrap} nav .links a.sec:hover{color:var(--txt)}
-  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
-  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
-  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
-  .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:1rem}
-  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-  @media(max-width:1360px){nav .links a.opt{display:none}}
-  @media(max-width:900px){nav .links a.sec{display:none}}
-  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.16),transparent 70%);pointer-events:none}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center;padding:64px 22px}
-  .h-top{grid-area:top}.h-bot{grid-area:bot}.f1{grid-area:f1}.f2{grid-area:f2}
-  .hero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:800;letter-spacing:-.025em;margin-top:.4em}
-  .hero p.lead{font-size:1.15rem;color:var(--mut);margin:0 0 1.6em;max-width:46ch}
-  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-  .hero figure img{width:100%;height:auto;display:block}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";padding:40px 22px}}
-  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
-  .resumo p{font-size:1.12rem;line-height:1.7;max-width:76ch;margin:.55em 0 0}
-  section{padding:62px 0;border-bottom:1px solid var(--line)}
-  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em;margin-top:.3em}
-  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:68ch}
-  .grid{display:grid;gap:16px}
-  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
-  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
-  .card h3{font-size:1.05rem;margin-bottom:.4em}
-  .card p{color:var(--mut);font-size:.95rem;margin:0}
-  .card p+p{margin-top:.6em}
-  .card ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:.95rem}.card li{margin:5px 0}
-  .card .img,.quem-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 14px;display:block;border:1px solid var(--line)}
-  .quem-img{aspect-ratio:3/2}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
-  @media(max-width:900px){.stats{grid-template-columns:1fr 1fr}}
-  @media(max-width:480px){.stats{grid-template-columns:1fr}}
-  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .stat b{display:block;font:800 clamp(1.8rem,4vw,2.5rem)/1.05 Sora,sans-serif;letter-spacing:-.02em;color:var(--amb)}
-  body.light .stat b{color:var(--txt)}
-  .stat span{display:block;color:var(--mut);font-size:.93rem;margin-top:.5em}
-  .fonte{font-size:.86rem;color:var(--mut);margin-top:14px;max-width:90ch}
-  /* foto grande com legenda */
-  .big{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-  .big img{width:100%;display:block}
-  .big figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,rgba(8,8,12,.92));color:#f1f1f4;font-size:.95rem}
-  .big figcaption b{font-family:Sora;color:#6C67BD}
-  .selo{position:absolute;top:14px;left:14px;background:#6C67BD;color:#0a0a14;font:800 .72rem Sora;letter-spacing:.16em;padding:.35em .75em;border-radius:6px;z-index:2}
-  .rel{position:relative}
-  /* riscos */
-  .risco .tags{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 .4em}
-  .tag{font:600 .74rem Sora;letter-spacing:.04em;border-radius:999px;padding:.2em .7em;border:1px solid var(--line);background:var(--bg2);color:var(--txt)}
-  .tag.sim{border-color:var(--ok);color:var(--ok)} .tag.parte{border-color:var(--mid);color:var(--mid)} .tag.nao{border-color:var(--bad);color:var(--bad)}
-  /* escada */
-  .escada{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;align-items:end}
-  .degrau{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:14px 14px 0 0;position:relative}
-  .degrau:nth-child(1){min-height:300px;border-top:4px solid var(--fill)} .degrau:nth-child(2){min-height:250px} .degrau:nth-child(3){min-height:200px} .degrau:nth-child(4){min-height:160px}
-  .degrau .n{font:800 2rem Sora;color:var(--amb)}
-  .degrau h3{font-size:1.05rem;margin:.2em 0 .4em}
-  .degrau p{color:var(--mut);font-size:.92rem;margin:0}
-  @media(max-width:760px){.escada{grid-template-columns:1fr}.degrau{min-height:0!important;border-radius:14px;margin-bottom:10px}}
-  .alerta{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:22px 24px;margin-top:22px}
-  body.light .alerta{border-color:#6C67BD}
-  .alerta h3{font-size:1.2rem;margin-bottom:.4em}
-  .alerta p{margin:.4em 0;max-width:80ch}
-  /* lançamento */
-  .lanc{background:var(--bg2)}
-  .lanc .kick{font:800 .8rem Sora;letter-spacing:.22em;color:var(--amb);text-transform:uppercase}
-  .lanc h2{font-size:clamp(1.9rem,5vw,3rem)}
-  .spec{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
-  @media(max-width:820px){.spec{grid-template-columns:1fr 1fr}}
-  .spec div{border-top:2px solid var(--fill);padding-top:10px}
-  .spec b{display:block;font:800 1.25rem Sora}
-  .spec span{color:var(--mut);font-size:.9rem}
-  .steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}
-  .steps li{position:relative;padding:0 0 18px 50px;counter-increment:s}
-  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 1rem/34px Sora;text-align:center}
-  .steps b{font-family:Sora}
-  .steps span{display:block;color:var(--mut);font-size:.94rem}
-  .tbl{width:100%;border-collapse:collapse;font-size:.93rem}
-  .tbl th,.tbl td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-  .tbl th{font-family:Sora;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
-  .tbl td:first-child{font-weight:600}
-  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);margin-top:18px}
-  @media(max-width:640px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:8px 0} .tbl td{display:block;border:none;padding:3px 14px}}
-  .linha{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
-  @media(max-width:700px){.linha{grid-template-columns:1fr}}
-  .tl{list-style:none;margin:0;padding:0}
-  .tl li{padding:0 0 14px 22px;border-left:2px solid var(--line);position:relative;font-size:.94rem;color:var(--mut)}
-  .tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--fill)}
-  .tl li b{color:var(--txt);font-family:Sora;display:block}
-  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font:.88rem/1.6 "JetBrains Mono",monospace;color:#d6d6e0;margin:.4em 0 0;white-space:pre-wrap}
-  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
-  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-  .fecho{font:800 clamp(1.5rem,3.6vw,2.3rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;max-width:24ch}
-</style>
-</head>
-<body>
-<nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">🏠</span> Casa Resiliente</a>
-<span class="sep">|</span>
-<span class="clubpro">
-<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-casaresiliente" rel="noopener" target="_blank">ARCKHÉ AI</a>
-<span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-casaresiliente" rel="noopener" target="_blank">PRO</a>
-</span>
-<div class="links">
-<a class="sec" href="#brasil">Brazil has changed</a>
-<a class="sec" href="#risco">Your risk</a>
-<a class="sec opt" href="#escada">The ladder</a>
-<a class="sec" href="#caixa">The Caixa</a>
-<a class="sec" href="#bunker">The Bunker</a>
-<a class="sec" href="#cofre">The Safe</a>
-<a class="sec opt" href="#negocio">The business</a>
-<span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
-<button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-casaresiliente" rel="noopener" target="_blank">GitHub</a>
-</div>
-</div></nav>
-
-<header class="hero" id="top">
-<div class="glow"></div>
-<div class="wrap">
-<div class="h-top"><span class="chip">An ARCKHÉ AI proposal · concepts, not products for sale</span>
-<h1>Your house may collapse. Your family doesn’t have to. Meet <span class="amb">Casa Resiliente</span></h1></div>
-<figure class="f1"><img alt="Cutaway house as a tornado approaches, with the family sheltering in a concrete bathroom at the center of the house" src="../assets/img/bunker-corte.jpg"/></figure>
-<div class="h-bot"><p class="lead">Do you know which disaster threatens your home? Floods, flash floods, landslides, mudflows, windstorms, or tornadoes: each requires different protection, and the wrong choice can be deadly. Here, you’ll learn about your risks and see what the Caixa, Bunker, and Safe could look like—solutions that don’t yet exist in Brazil.</p>
-<div class="cta">
-<a class="btn" href="#risco">Find out my risk</a>
-<a class="btn ghost" href="#caixa">See the 3 concepts</a>
-</div></div>
-<figure class="f2"><img alt="Tornado-destroyed house and the family emerging unharmed from a concrete room: the house collapsed, but you didn’t" src="../assets/../capa/capa.png"/></figure>
-</div>
-</header>
-
-<main>
-<section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In a nutshell</span>
-<p><strong>Our homes weren’t built for the climate we’re facing.</strong> Casa Resiliente is an open, free proposal: a guide to help you find out what kind of disaster threatens where you live and what truly protects you from each one. It also imagines what three solutions already available abroad could look like in Brazil: a survival kit, a safe room inside the home, and a prefabricated steel safe. It’s for families, builders, and aspiring entrepreneurs. We sell nothing: product images are <strong>concepts</strong>, and any real construction requires an engineer with an ART (Technical Responsibility Record, the document in which the engineer takes responsibility for the construction). You don’t need anything to read it.</p>
-</div></section>
-
-<section id="brasil"><div class="wrap">
-<span class="chip">Brazil has changed</span>
-<h2>In four years, the country has seen <span class="amb">it all</span></h2>
-<p class="sub">Floods covering entire cities, hillsides collapsing, mud rushing through neighborhoods, and real tornadoes in the South. It’s not just one risk. It’s a map of risks.</p>
-<div class="stats">
-<div class="stat"><b>184</b><span>people died in the 2024 floods in Rio Grande do Sul, with more than 2.3 million people affected.</span></div>
-<div class="stat"><b>233</b><span>people died in Petrópolis (RJ) in February 2022, most of them in landslides.</span></div>
-<div class="stat"><b>683 mm</b><span>of rain fell in about 24 hours on the north coast of SP in 2023. São Sebastião had 64 deaths.</span></div>
-<div class="stat"><b>F4</b><span>was the final rating of the tornado that destroyed Rio Bonito do Iguaçu (PR) on 7/11/2025: 6 dead and more than 400 injured.</span></div>
-</div>
-<div class="grid g2" style="margin-top:22px">
-<figure class="big" style="margin:0"><img alt="Neighborhood flooded up to the windows, with a rescue boat in the distance" loading="lazy" src="../assets/img/risco-enchente.jpg"/><figcaption><b>Flood:</b> water rises over days and covers the entire ground floor.</figcaption></figure>
-<figure class="big" style="margin:0"><img alt="Funnel tornado touching the ground over a small town" loading="lazy" src="../assets/img/risco-tornado.jpg"/><figcaption><b>Tornado:</b> minutes of warning; the strongest bring winds over 300 km/h.</figcaption></figure>
-</div>
-<div class="stats">
-<div class="stat"><b>4.6M</b><span>people live in high or very high risk areas already mapped by the Geological Survey of Brazil (Feb/2026).</span></div>
-<div class="stat"><b>1,803</b><span>municipalities already have this risk area map made by the SGB.</span></div>
-<div class="stat"><b>77.8M</b><span>lightning strikes per year on average, according to INPE. Brazil has more lightning than any other country.</span></div>
-<div class="stat"><b>51+</b><span>people died in the September 2023 extratropical cyclone in the Taquari Valley (RS).</span></div>
-</div>
-<p class="fonte">Sources: Civil Defense of RS (2024 and 2025 reports); Agência Brasil (Petrópolis); FAPESP Agency and Cemaden (north coast of SP); Simepar, final report of 26/11/2025 (Rio Bonito do Iguaçu); SGB dashboard cited by Portal Amazônia (Feb/2026); INPE (lightning); Civil Defense of RS (cyclone, report of 5/10/2023).</p>
-</div></section>
-
-<section id="video"><div class="wrap">
-<span class="chip">Video</span>
-<h2>Video in production</h2>
-<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
-<p class="sub">The video for this proposal is in production and will appear here once published. In the meantime, the first step is just below: <a href="#risco">find out what risks your home faces</a>.</p>
-</div></section>
-
-<section id="escada"><div class="wrap">
-<span class="chip">The method</span>
-<h2>The protection ladder: <span class="amb">the order that saves lives</span></h2>
-<p class="sub">Every protection plan, for any disaster, fits into four steps. The higher the step, the more lives it saves. Always start at the top.</p>
-<div class="escada">
-<div class="degrau"><div class="n">1</div><h3>Don’t be there</h3><p>Where the house is located. Against mudflows and powerful flash floods, it’s the only protection that works. No construction can hold back a collapsing hillside.</p></div>
-<div class="degrau"><div class="n">2</div><h3>Leave in time</h3><p>Alerts on your phone, an agreed escape route, a go-bag ready by the door. Most lives are saved here.</p></div>
-<div class="degrau"><div class="n">3</div><h3>Withstand it</h3><p>A roof tied down, a safe room, a barrier at the door. Works against wind, hail, and flooding.</p></div>
-<div class="degrau"><div class="n">4</div><h3>Get back to normal</h3><p>Water, food, saved documents, better rebuilding. It’s what separates a bad day from a lost year.</p></div>
-</div>
-<div class="alerta">
-<h3>⚠️ The paradox: the best tornado shelter is a trap in a flood</h3>
-<p>A wind shelter is on the lowest, most enclosed level of the house. In a flood, that’s exactly where the water gets first. So the first question is never “what shelter should I build?” but <strong>“what is my risk?”</strong> Where it floods, the shelter goes upstairs. Where the hillside may collapse, the answer is to leave.</p>
-</div>
-</div></section>
-
-<section id="risco"><div class="wrap">
-<span class="chip">Your risk</span>
-<h2>What disaster <span class="amb">could reach you?</span></h2>
-<p class="sub">Each hazard has a different warning time and calls for a different response. The label shows whether construction can help.</p>
-<div class="grid g3">
-<div class="card risco"><img alt="Neighborhood flooded up to the windows" class="img" loading="lazy" src="../assets/img/risco-enchente.jpg"/><h3>🌊 River flood</h3><div class="tags"><span class="tag">warning: days</span><span class="tag parte">construction: partly</span></div><p>The river rises slowly and floods entire neighborhoods. It kills those who stay behind. Protection: leave early, elevate the house, and move outlets and the electrical panel upstairs.</p></div>
-<div class="card risco"><img alt="Flash flood sweeping a car down a hill" class="img" loading="lazy" src="../assets/img/risco-enxurrada.jpg"/><h3>🌀 Flash flood</h3><div class="tags"><span class="tag">warning: minutes to hours</span><span class="tag nao">construction: hardly helps</span></div><p>Water rushes down the valley and sloped streets. It kills people who try to cross it. Protection: don’t live in the path of the water and never cross a current.</p></div>
-<div class="card risco"><img alt="Slope scarred by a landslide, with buried houses" class="img" loading="lazy" src="../assets/img/risco-deslizamento.jpg"/><h3>⛰️ Landslide</h3><div class="tags"><span class="tag">warning: hours of rain</span><span class="tag parte">construction: sometimes</span></div><p>After days of rain, the hillside gives way. Warning signs include cracks, leaning trees, and water seeping out. Protection: drainage, never cut into the slope, and leave in time. Leave when: Civil Defense issues an alert; heavy rain continues for hours; you hear cracking in the ground or walls; doors and windows start sticking; or muddy water seeps from the hillside.</p></div>
-<div class="card risco"><img alt="Mudflow carrying rocks and tree trunks through a neighborhood" class="img" loading="lazy" src="../assets/img/risco-lama.jpg"/><h3>🟤 Mudflow</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag nao">construction: no</span></div><p>Mud, rocks, and tree trunks rush down the mountains like a solid river. It has happened on the north coast of SP and in Petrópolis. Protection: choose where you live carefully and leave early.</p></div>
-<div class="card risco"><img alt="Roof being torn off by the wind" class="img" loading="lazy" src="../assets/img/risco-vento.jpg"/><h3>💨 Windstorm and downburst</h3><div class="tags"><span class="tag">warning: minutes or none</span><span class="tag sim">construction: yes</span></div><p>A column of air descends from a cloud and spreads across the ground. Inmet has measured gusts of 126 km/h in Chapecó. Protection: tie the roof down to the foundation.</p></div>
-<div class="card risco"><img alt="Tornado touching the ground" class="img" loading="lazy" src="../assets/img/risco-tornado.jpg"/><h3>🌪️ Tornado</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag sim">construction: yes</span></div><p>A rotating funnel that hurls roof tiles, timber, and cars. Brazil’s tornado corridor runs from the South to western SP and MS. Protection: a concrete safe room. <strong>If you don’t have a shelter today:</strong> go to a bathroom or hallway in the center of the house, on the ground floor (if it doesn’t flood there), away from windows; crouch, cover yourself with a mattress, and protect your head and neck.</p></div>
-<div class="card risco"><img alt="Large hailstones puncturing roof tiles and breaking a car window" class="img" loading="lazy" src="../assets/img/risco-granizo.jpg"/><h3>🧊 Hail</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag sim">construction: yes</span></div><p>Hailstones puncture thin roof tiles and break glass. Protection: get inside and stay away from windows and skylights; use stronger roof tiles, screens, and covered parking.</p></div>
-<div class="card risco"><h3>⚡ Lightning and 🌀 cyclone</h3><div class="tags"><span class="tag">lightning: seconds · cyclone: days</span><span class="tag sim">construction: yes</span></div><p>Lightning: lightning protection (the system specified in standard NBR 5419) and the rule “when you hear thunder, go inside.” Cyclone: tie down the roof and secure anything loose in the yard.</p></div>
-<div class="card risco"><h3>🌊 Coastal surge</h3><div class="tags"><span class="tag">warning: days</span><span class="tag parte">construction: limited</span></div><p>Waves surge onto the shoreline. Protection: keep your distance from the sea and leave when there’s an alert.</p></div>
-</div>
-
-<div class="alerta">
-<h3>⏱️ What about a storm that comes with no warning—or at the last minute?</h3>
-<p>The weather forecast tells you about the day. The life-saving alert tells you about the next few minutes. Three things are worth their weight in gold:</p>
-<p><strong>1. Civil Defense alerts on your phone.</strong> They sound even when your phone is on silent, on newer 4G devices. To make sure you receive them, text your ZIP code by SMS to <strong>40199</strong>: it is free, and you start getting text warnings of heavy rain, windstorms and floods for your area.<br/>
-<strong>2. Signs in the sky.</strong> A low shelf cloud, a sudden cold wind, a rapidly darkening sky, hail: these give you minutes of warning. Go inside and head to the most protected room.<br/>
-<strong>3. The plan.</strong> Everyone in the house knows where to go without asking: the wind shelter or the upper floor, away from the water.</p>
-</div>
-
-<h3 style="margin:36px 0 8px;font-size:1.35rem" id="comecar">Find out your risk in 5 steps</h3>
-<ol class="steps">
-<li><b>Check the official map.</b><span>The Geological Survey of Brazil (SGB) maps streets at risk of landslides and flooding in 1,803 municipalities (the technical term is “risk zoning”). Open the <a href="https://www.sgb.gov.br/produtos-por-estado-cartografia-de-riscos-geologicos" rel="noopener" target="_blank">list by state</a> or the <a href="https://geoportal.sgb.gov.br/desastres/" rel="noopener" target="_blank">interactive map</a>, or ask your city’s Civil Defense office.</span></li>
-<li><b>See what has happened before.</b><span>The <a href="https://atlasdigital.mdr.gov.br/" rel="noopener" target="_blank">Digital Atlas of Disasters in Brazil</a> shows each municipality’s history. Talk to longtime neighbors, too: they know how far the water has reached.</span></li>
-<li><b>Check if your city is monitored.</b><span><a href="https://www.gov.br/cemaden/pt-br" rel="noopener" target="_blank">Cemaden</a> (Brazil’s federal disaster alert center) monitors 1,133 municipalities. Register your ZIP code by texting 40199.</span></li>
-<li><b>Look at the land with fresh eyes.</b><span>A cut slope behind the house, new cracks, a leaning tree or utility pole, water seeping from a hillside, a home at the bottom of a valley or in the path of runoff, and the distance to a river.</span></li>
-<li><b>Write down your risk profile.</b><span>The 1 to 3 main risks to your home. Those are what you address first, following the protection ladder.</span></li>
-</ol>
-<div class="card" style="margin-top:12px"><h3>🤖 Shortcut: ask an AI to build your risk profile</h3><p>Paste the request below into ChatGPT, Claude, or Gemini, replacing the address. It will research and build your profile with you. No installation required.</p>
-<pre id="pedidoTxt">I want to find out what natural disaster risks threaten my home. Address (or neighborhood and city): [WRITE HERE].
+<!DOCTYPE html> <html lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>Casa Resiliente: the house may collapse, but your family doesn’t — a case for Brazil</title> <meta content="Floods, flash floods, landslides, mudflows, windstorms, downbursts, and tornadoes: how to find out what threatens your home, how to protect yourself from each hazard, and what the Caixa, Bunker, and Survival Safe could look like in Brazil. An open proposal for solutions and business." name="description"> <meta content="Casa Resiliente: the house collapsed, but you didn’t" property="og:title"> <meta content="Brazil has changed. What would it take to protect your family from floods, mud, windstorms, and tornadoes? A proposal for solutions and business." property="og:description"> <meta content="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/assets/../capa/capa.png" property="og:image"> <link href="https://fonts.googleapis.com" rel="preconnect"> <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"> <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/en/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/es/" hreflang="es" rel="alternate"> <style>:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#aa85b1;--sky:#697B93;--fill:#6C67BD;--tint:rgba(250,204,21,.12);--ok:#6C67BD;--bad:#F0918A;--mid:#f5b971;color-scheme:dark}body.light{--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--fill:#6C67BD;--tint:#6C67BD;--ok:#0E6B55;--bad:#A83426;--mid:#9a5b08;color-scheme:light}body.light .hero .glow{opacity:.5}body.light nav{background:rgba(246,247,249,.85)}body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6c67bd 55%)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}a{color:var(--amb);text-decoration:none}body.light footer a,body.light main a:not(.btn){color:#6c67bd;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}img{max-width:100%}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}.mut{color:var(--mut)}.amb{color:var(--amb)}.chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;gap:22px;height:60px}nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}nav .brand .emoji{font-size:1.25rem}nav .sep{color:var(--mut);opacity:.45}nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}nav .brandlinks{display:inline-flex;align-items:center;gap:6px}nav .links{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:.92rem}nav .links a.sec{color:var(--mut);white-space:nowrap}nav .links a.sec:hover{color:var(--txt)}.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:var(--tint)}.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}.tgl:hover{border-color:var(--amb)}.btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:1rem}.btn.ghost{background:0 0;color:var(--txt);border:1px solid var(--line)}@media(max-width:1360px){nav .links a.opt{display:none}}@media(max-width:900px){nav .links a.sec{display:none}}@media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap}nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between}nav .btn{padding:.45em .7em;font-size:.82rem}.tgl{width:34px;height:34px}}.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.16),transparent 70%);pointer-events:none}.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center;padding:64px 22px}.h-top{grid-area:top}.h-bot{grid-area:bot}.f1{grid-area:f1}.f2{grid-area:f2}.hero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:800;letter-spacing:-.025em;margin-top:.4em}.hero p.lead{font-size:1.15rem;color:var(--mut);margin:0 0 1.6em;max-width:46ch}.hero .cta{display:flex;gap:12px;flex-wrap:wrap}.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}.hero figure img{width:100%;height:auto;display:block}@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";padding:40px 22px}}.resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}.resumo p{font-size:1.12rem;line-height:1.7;max-width:76ch;margin:.55em 0 0}section{padding:62px 0;border-bottom:1px solid var(--line)}section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em;margin-top:.3em}section .sub{color:var(--mut);margin:.6em 0 2em;max-width:68ch}.grid{display:grid;gap:16px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}@media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}@media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}.card h3{font-size:1.05rem;margin-bottom:.4em}.card p{color:var(--mut);font-size:.95rem;margin:0}.card p+p{margin-top:.6em}.card ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:.95rem}.card li{margin:5px 0}.card .img,.quem-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 14px;display:block;border:1px solid var(--line)}.quem-img{aspect-ratio:3/2}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}@media(max-width:900px){.stats{grid-template-columns:1fr 1fr}}@media(max-width:480px){.stats{grid-template-columns:1fr}}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.stat b{display:block;font:800 clamp(1.8rem,4vw,2.5rem)/1.05 Sora,sans-serif;letter-spacing:-.02em;color:var(--amb)}body.light .stat b{color:var(--txt)}.stat span{display:block;color:var(--mut);font-size:.93rem;margin-top:.5em}.fonte{font-size:.86rem;color:var(--mut);margin-top:14px;max-width:90ch}.big{position:relative;margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}.big img{width:100%;display:block}.big figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,rgba(8,8,12,.92));color:#f1f1f4;font-size:.95rem}.big figcaption b{font-family:Sora;color:#6c67bd}.selo{position:absolute;top:14px;left:14px;background:#6c67bd;color:#0a0a14;font:800 .72rem Sora;letter-spacing:.16em;padding:.35em .75em;border-radius:6px;z-index:2}.rel{position:relative}.risco .tags{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 .4em}.tag{font:600 .74rem Sora;letter-spacing:.04em;border-radius:999px;padding:.2em .7em;border:1px solid var(--line);background:var(--bg2);color:var(--txt)}.tag.sim{border-color:var(--ok);color:var(--ok)}.tag.parte{border-color:var(--mid);color:var(--mid)}.tag.nao{border-color:var(--bad);color:var(--bad)}.escada{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;align-items:end}.degrau{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:14px 14px 0 0;position:relative}.degrau:first-child{min-height:300px;border-top:4px solid var(--fill)}.degrau:nth-child(2){min-height:250px}.degrau:nth-child(3){min-height:200px}.degrau:nth-child(4){min-height:160px}.degrau .n{font:800 2rem Sora;color:var(--amb)}.degrau h3{font-size:1.05rem;margin:.2em 0 .4em}.degrau p{color:var(--mut);font-size:.92rem;margin:0}@media(max-width:760px){.escada{grid-template-columns:1fr}.degrau{min-height:0!important;border-radius:14px;margin-bottom:10px}}.alerta{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:22px 24px;margin-top:22px}body.light .alerta{border-color:#6c67bd}.alerta h3{font-size:1.2rem;margin-bottom:.4em}.alerta p{margin:.4em 0;max-width:80ch}.lanc{background:var(--bg2)}.lanc .kick{font:800 .8rem Sora;letter-spacing:.22em;color:var(--amb);text-transform:uppercase}.lanc h2{font-size:clamp(1.9rem,5vw,3rem)}.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}@media(max-width:820px){.spec{grid-template-columns:1fr 1fr}}.spec div{border-top:2px solid var(--fill);padding-top:10px}.spec b{display:block;font:800 1.25rem Sora}.spec span{color:var(--mut);font-size:.9rem}.steps{list-style:none;margin:16px 0 0;padding:0;counter-reset:s}.steps li{position:relative;padding:0 0 18px 50px;counter-increment:s}.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 1rem/34px Sora;text-align:center}.steps b{font-family:Sora}.steps span{display:block;color:var(--mut);font-size:.94rem}.tbl{width:100%;border-collapse:collapse;font-size:.93rem}.tbl td,.tbl th{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}.tbl th{font-family:Sora;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}.tbl td:first-child{font-weight:600}.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);margin-top:18px}@media(max-width:640px){.tbl thead{display:none}.tbl tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.tbl td{display:block;border:none;padding:3px 14px}}.linha{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}@media(max-width:700px){.linha{grid-template-columns:1fr}}.tl{list-style:none;margin:0;padding:0}.tl li{padding:0 0 14px 22px;border-left:2px solid var(--line);position:relative;font-size:.94rem;color:var(--mut)}.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--fill)}.tl li b{color:var(--txt);font-family:Sora;display:block}pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font:.88rem/1.6 "JetBrains Mono",monospace;color:#d6d6e0;margin:.4em 0 0;white-space:pre-wrap}footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}.fecho{font:800 clamp(1.5rem,3.6vw,2.3rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;max-width:24ch}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <nav><div class="wrap"> <a class="brand" href="#top"><span class="emoji">🏠</span> Casa Resiliente</a> <span class="sep">|</span> <span class="brandlinks"> <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-casaresiliente" rel="noopener" target="_blank">Arckhé</a>  </span> <div class="links"> <a class="sec" href="#brasil">Brazil has changed</a> <a class="sec" href="#risco">Your risk</a> <a class="sec opt" href="#escada">The ladder</a> <a class="sec" href="#caixa">The Caixa</a> <a class="sec" href="#bunker">The Bunker</a> <a class="sec" href="#cofre">The Safe</a> <a class="sec opt" href="#negocio">The business</a> <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span> <button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button> <a class="btn" href="https://github.com/linnoff88-dev/arckhe-casaresiliente" rel="noopener" target="_blank">GitHub</a> </div> </div></nav> <header class="hero" id="top"> <div class="glow"></div> <div class="wrap"> <div class="h-top"><span class="chip">An ARCKHÉ AI proposal · concepts, not products for sale</span> <h1>Your house may collapse. Your family doesn’t have to. Meet <span class="amb">Casa Resiliente</span></h1></div> <figure class="f1"><img alt="Cutaway house as a tornado approaches, with the family sheltering in a concrete bathroom at the center of the house" src="../assets/img/bunker-corte.jpg"></figure> <div class="h-bot"><p class="lead">Do you know which disaster threatens your home? Floods, flash floods, landslides, mudflows, windstorms, or tornadoes: each requires different protection, and the wrong choice can be deadly. Here, you’ll learn about your risks and see what the Caixa, Bunker, and Safe could look like—solutions that don’t yet exist in Brazil.</p> <div class="cta"> <a class="btn" href="#risco">Find out my risk</a> <a class="btn ghost" href="#caixa">See the 3 concepts</a> </div></div> <figure class="f2"><img alt="Tornado-destroyed house and the family emerging unharmed from a concrete room: the house collapsed, but you didn’t" src="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/"></figure> </div> </header> <main> <section class="resumo" id="resumo"><div class="wrap"> <span class="chip">In a nutshell</span> <p><strong>Our homes weren’t built for the climate we’re facing.</strong> Casa Resiliente is an open, free proposal: a guide to help you find out what kind of disaster threatens where you live and what truly protects you from each one. It also imagines what three solutions already available abroad could look like in Brazil: a survival kit, a safe room inside the home, and a prefabricated steel safe. It’s for families, builders, and aspiring entrepreneurs. We sell nothing: product images are <strong>concepts</strong>, and any real construction requires an engineer with an ART (Technical Responsibility Record, the document in which the engineer takes responsibility for the construction). You don’t need anything to read it.</p> </div></section> <section id="brasil"><div class="wrap"> <span class="chip">Brazil has changed</span> <h2>In four years, the country has seen <span class="amb">it all</span></h2> <p class="sub">Floods covering entire cities, hillsides collapsing, mud rushing through neighborhoods, and real tornadoes in the South. It’s not just one risk. It’s a map of risks.</p> <div class="stats"> <div class="stat"><b>184</b><span>people died in the 2024 floods in Rio Grande do Sul, with more than 2.3 million people affected.</span></div> <div class="stat"><b>233</b><span>people died in Petrópolis (RJ) in February 2022, most of them in landslides.</span></div> <div class="stat"><b>683 mm</b><span>of rain fell in about 24 hours on the north coast of SP in 2023. São Sebastião had 64 deaths.</span></div> <div class="stat"><b>F4</b><span>was the final rating of the tornado that destroyed Rio Bonito do Iguaçu (PR) on 7/11/2025: 6 dead and more than 400 injured.</span></div> </div> <div class="grid g2" style="margin-top:22px"> <figure class="big" style="margin:0"><img alt="Neighborhood flooded up to the windows, with a rescue boat in the distance" loading="lazy" src="../assets/img/risco-enchente.jpg"><figcaption><b>Flood:</b> water rises over days and covers the entire ground floor.</figcaption></figure> <figure class="big" style="margin:0"><img alt="Funnel tornado touching the ground over a small town" loading="lazy" src="../assets/img/risco-tornado.jpg"><figcaption><b>Tornado:</b> minutes of warning; the strongest bring winds over 300 km/h.</figcaption></figure> </div> <div class="stats"> <div class="stat"><b>4.6M</b><span>people live in high or very high risk areas already mapped by the Geological Survey of Brazil (Feb/2026).</span></div> <div class="stat"><b>1,803</b><span>municipalities already have this risk area map made by the SGB.</span></div> <div class="stat"><b>77.8M</b><span>lightning strikes per year on average, according to INPE. Brazil has more lightning than any other country.</span></div> <div class="stat"><b>51+</b><span>people died in the September 2023 extratropical cyclone in the Taquari Valley (RS).</span></div> </div> <p class="fonte">Sources: Civil Defense of RS (2024 and 2025 reports); Agência Brasil (Petrópolis); FAPESP Agency and Cemaden (north coast of SP); Simepar, final report of 26/11/2025 (Rio Bonito do Iguaçu); SGB dashboard cited by Portal Amazônia (Feb/2026); INPE (lightning); Civil Defense of RS (cyclone, report of 5/10/2023).</p> </div></section> <section id="video"><div class="wrap"> <span class="chip">Video</span> <h2>Video in production</h2> <p class="sub">The video for this proposal is in production and will appear here once published. In the meantime, the first step is just below: <a href="#risco">find out what risks your home faces</a>.</p> </div></section> <section id="escada"><div class="wrap"> <span class="chip">The method</span> <h2>The protection ladder: <span class="amb">the order that saves lives</span></h2> <p class="sub">Every protection plan, for any disaster, fits into four steps. The higher the step, the more lives it saves. Always start at the top.</p> <div class="escada"> <div class="degrau"><div class="n">1</div><h3>Don’t be there</h3><p>Where the house is located. Against mudflows and powerful flash floods, it’s the only protection that works. No construction can hold back a collapsing hillside.</p></div> <div class="degrau"><div class="n">2</div><h3>Leave in time</h3><p>Alerts on your phone, an agreed escape route, a go-bag ready by the door. Most lives are saved here.</p></div> <div class="degrau"><div class="n">3</div><h3>Withstand it</h3><p>A roof tied down, a safe room, a barrier at the door. Works against wind, hail, and flooding.</p></div> <div class="degrau"><div class="n">4</div><h3>Get back to normal</h3><p>Water, food, saved documents, better rebuilding. It’s what separates a bad day from a lost year.</p></div> </div> <div class="alerta"> <h3>⚠️ The paradox: the best tornado shelter is a trap in a flood</h3> <p>A wind shelter is on the lowest, most enclosed level of the house. In a flood, that’s exactly where the water gets first. So the first question is never “what shelter should I build?” but <strong>“what is my risk?”</strong> Where it floods, the shelter goes upstairs. Where the hillside may collapse, the answer is to leave.</p> </div> </div></section> <section id="risco"><div class="wrap"> <span class="chip">Your risk</span> <h2>What disaster <span class="amb">could reach you?</span></h2> <p class="sub">Each hazard has a different warning time and calls for a different response. The label shows whether construction can help.</p> <div class="grid g3"> <div class="card risco"><img alt="Neighborhood flooded up to the windows" class="img" loading="lazy" src="../assets/img/risco-enchente.jpg"><h3>🌊 River flood</h3><div class="tags"><span class="tag">warning: days</span><span class="tag parte">construction: partly</span></div><p>The river rises slowly and floods entire neighborhoods. It kills those who stay behind. Protection: leave early, elevate the house, and move outlets and the electrical panel upstairs.</p></div> <div class="card risco"><img alt="Flash flood sweeping a car down a hill" class="img" loading="lazy" src="../assets/img/risco-enxurrada.jpg"><h3>🌀 Flash flood</h3><div class="tags"><span class="tag">warning: minutes to hours</span><span class="tag nao">construction: hardly helps</span></div><p>Water rushes down the valley and sloped streets. It kills people who try to cross it. Protection: don’t live in the path of the water and never cross a current.</p></div> <div class="card risco"><img alt="Slope scarred by a landslide, with buried houses" class="img" loading="lazy" src="../assets/img/risco-deslizamento.jpg"><h3>⛰️ Landslide</h3><div class="tags"><span class="tag">warning: hours of rain</span><span class="tag parte">construction: sometimes</span></div><p>After days of rain, the hillside gives way. Warning signs include cracks, leaning trees, and water seeping out. Protection: drainage, never cut into the slope, and leave in time. Leave when: Civil Defense issues an alert; heavy rain continues for hours; you hear cracking in the ground or walls; doors and windows start sticking; or muddy water seeps from the hillside.</p></div> <div class="card risco"><img alt="Mudflow carrying rocks and tree trunks through a neighborhood" class="img" loading="lazy" src="../assets/img/risco-lama.jpg"><h3>🟤 Mudflow</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag nao">construction: no</span></div><p>Mud, rocks, and tree trunks rush down the mountains like a solid river. It has happened on the north coast of SP and in Petrópolis. Protection: choose where you live carefully and leave early.</p></div> <div class="card risco"><img alt="Roof being torn off by the wind" class="img" loading="lazy" src="../assets/img/risco-vento.jpg"><h3>💨 Windstorm and downburst</h3><div class="tags"><span class="tag">warning: minutes or none</span><span class="tag sim">construction: yes</span></div><p>A column of air descends from a cloud and spreads across the ground. Inmet has measured gusts of 126 km/h in Chapecó. Protection: tie the roof down to the foundation.</p></div> <div class="card risco"><img alt="Tornado touching the ground" class="img" loading="lazy" src="../assets/img/risco-tornado.jpg"><h3>🌪️ Tornado</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag sim">construction: yes</span></div><p>A rotating funnel that hurls roof tiles, timber, and cars. Brazil’s tornado corridor runs from the South to western SP and MS. Protection: a concrete safe room. <strong>If you don’t have a shelter today:</strong> go to a bathroom or hallway in the center of the house, on the ground floor (if it doesn’t flood there), away from windows; crouch, cover yourself with a mattress, and protect your head and neck.</p></div> <div class="card risco"><img alt="Large hailstones puncturing roof tiles and breaking a car window" class="img" loading="lazy" src="../assets/img/risco-granizo.jpg"><h3>🧊 Hail</h3><div class="tags"><span class="tag">warning: minutes</span><span class="tag sim">construction: yes</span></div><p>Hailstones puncture thin roof tiles and break glass. Protection: get inside and stay away from windows and skylights; use stronger roof tiles, screens, and covered parking.</p></div> <div class="card risco"><h3>⚡ Lightning and 🌀 cyclone</h3><div class="tags"><span class="tag">lightning: seconds · cyclone: days</span><span class="tag sim">construction: yes</span></div><p>Lightning: lightning protection (the system specified in standard NBR 5419) and the rule “when you hear thunder, go inside.” Cyclone: tie down the roof and secure anything loose in the yard.</p></div> <div class="card risco"><h3>🌊 Coastal surge</h3><div class="tags"><span class="tag">warning: days</span><span class="tag parte">construction: limited</span></div><p>Waves surge onto the shoreline. Protection: keep your distance from the sea and leave when there’s an alert.</p></div> </div> <div class="alerta"> <h3>⏱️ What about a storm that comes with no warning—or at the last minute?</h3> <p>The weather forecast tells you about the day. The life-saving alert tells you about the next few minutes. Three things are worth their weight in gold:</p> <p><strong>1. Civil Defense alerts on your phone.</strong> They sound even when your phone is on silent, on newer 4G devices. To make sure you receive them, text your ZIP code by SMS to <strong>40199</strong>: it is free, and you start getting text warnings of heavy rain, windstorms and floods for your area.<br> <strong>2. Signs in the sky.</strong> A low shelf cloud, a sudden cold wind, a rapidly darkening sky, hail: these give you minutes of warning. Go inside and head to the most protected room.<br> <strong>3. The plan.</strong> Everyone in the house knows where to go without asking: the wind shelter or the upper floor, away from the water.</p> </div> <h3 style="margin:36px 0 8px;font-size:1.35rem" id="comecar">Find out your risk in 5 steps</h3> <ol class="steps"> <li><b>Check the official map.</b><span>The Geological Survey of Brazil (SGB) maps streets at risk of landslides and flooding in 1,803 municipalities (the technical term is “risk zoning”). Open the <a href="https://www.sgb.gov.br/produtos-por-estado-cartografia-de-riscos-geologicos" rel="noopener" target="_blank">list by state</a> or the <a href="https://geoportal.sgb.gov.br/desastres/" rel="noopener" target="_blank">interactive map</a>, or ask your city’s Civil Defense office.</span></li> <li><b>See what has happened before.</b><span>The <a href="https://atlasdigital.mdr.gov.br/" rel="noopener" target="_blank">Digital Atlas of Disasters in Brazil</a> shows each municipality’s history. Talk to longtime neighbors, too: they know how far the water has reached.</span></li> <li><b>Check if your city is monitored.</b><span><a href="https://www.gov.br/cemaden/pt-br" rel="noopener" target="_blank">Cemaden</a> (Brazil’s federal disaster alert center) monitors 1,133 municipalities. Register your ZIP code by texting 40199.</span></li> <li><b>Look at the land with fresh eyes.</b><span>A cut slope behind the house, new cracks, a leaning tree or utility pole, water seeping from a hillside, a home at the bottom of a valley or in the path of runoff, and the distance to a river.</span></li> <li><b>Write down your risk profile.</b><span>The 1 to 3 main risks to your home. Those are what you address first, following the protection ladder.</span></li> </ol> <div class="card" style="margin-top:12px"><h3>🤖 Shortcut: ask an AI to build your risk profile</h3><p>Paste the request below into ChatGPT, Claude, or Gemini, replacing the address. It will research and build your profile with you. No installation required.</p> <pre id="pedidoTxt">I want to find out what natural disaster risks threaten my home. Address (or neighborhood and city): [WRITE HERE].
 1. Find out whether the municipality has risk area zoning from the Geological Survey of Brazil (SGB) and whether my neighborhood appears on it.
 2. Check the municipality’s disaster history (the Digital Atlas of Disasters and S2iD, Brazil’s federal disaster reporting system) and news reports about floods, flash floods, landslides, mudflows, windstorms, hail, and tornadoes.
 3. Tell me whether the city is monitored by Cemaden, Brazil’s federal disaster alert center.
 4. Ask me questions about my property (slope, nearby river, valley bottom, cracks, and how far the water has reached before).
 5. Build my risk profile: the 1 to 3 main risks, each one’s warning time, and what to do, in this order: don’t be there, leave in time, withstand it, get back to normal.
-Cite the source for every piece of information and say when you’re unsure. Remember that structural work requires an engineer.</pre>
-<p style="margin-top:10px"><button class="btn" id="copiarPedido">Copy the request</button></p></div>
-</div></section>
-
-<section id="quem"><div class="wrap">
-<span class="chip">Who it’s for</span>
-<h2>What each person <span class="amb">gets from this proposal</span></h2>
-<div class="grid g4">
-<div class="card"><img alt="Family in the kitchen checking a phone alert as rain falls outside the window" class="quem-img" loading="lazy" src="../assets/img/quem-familia.jpg"/><h3>👨‍👩‍👧 Families</h3><p>Know your home’s risks, agree on what everyone will do, and get supplies ready. You can start without spending anything.</p></div>
-<div class="card"><img alt="Engineer and construction foreman reviewing plans for a reinforced room" class="quem-img" loading="lazy" src="../assets/img/quem-construtor.jpg"/><h3>👷 Builders</h3><p>A new service: safe rooms, tied-down roofs, and elevated homes for new construction and renovations.</p></div>
-<div class="card"><img alt="Entrepreneur assembling survival kits in a workshop" class="quem-img" loading="lazy" src="../assets/img/quem-empreendedor.jpg"/><h3>🚀 Entrepreneurs</h3><p>A market that doesn’t exist here yet: kits, safes, barriers, alerts, and risk inspections.</p></div>
-<div class="card"><img alt="Farmer watching a storm approach over a field" class="quem-img" loading="lazy" src="../assets/img/quem-rural.jpg"/><h3>🌾 Rural residents</h3><p>Where help takes hours to arrive, having your own shelter, water, and backup power matters even more.</p></div>
-</div>
-</div></section>
-
-<section class="lanc" id="caixa"><div class="wrap">
-<div class="kick">Concept 1 · launch</div>
-<h2>The <span class="amb">Caixa</span>: 72 hours of essentials, all in one box</h2>
-<p class="sub">After a disaster, it can take three days for help to arrive: roads are cut off, there’s no power or cell service. The Caixa holds everything your family needs during that time, ready in one place and replaced before it expires.</p>
-<figure class="big"><span class="selo">CONCEPT</span><img alt="Black survival kit with a yellow stripe on a pedestal, storm outside the window" loading="lazy" src="../assets/img/caixa-hero.jpg"/><figcaption><b>The Casa 72 h Caixa.</b> Black, with a yellow stripe, waterproof, and with a handle. It stays near the door.</figcaption></figure>
-<div class="spec">
-<div><b>72 h</b><span>for 4 people</span></div>
-<div><b>~4 L</b><span>of water per person per day, in a pack beside the box (about 48 L for 4 people)</span></div>
-<div><b>0</b><span>outlets: everything runs on batteries, a hand crank, or a power bank</span></div>
-<div><b>Once a year</b><span>replacements are delivered to your home</span></div>
-</div>
-<figure class="big"><span class="selo">CONCEPT</span><img alt="Exploded view of the open box with its contents floating around it" loading="lazy" src="../assets/img/caixa-explodida.jpg"/><figcaption><b>What’s inside:</b> water, food, hand-crank radio, flashlight, helmet, first-aid supplies, power bank, whistle, gloves, emergency blanket, and a waterproof document pouch.</figcaption></figure>
-<h3 style="margin:34px 0 4px;font-size:1.3rem">Four versions, one for each risk</h3>
-<figure class="big"><span class="selo">CONCEPT</span><img alt="Four products from the same line: backpack, medium box, box with life vest, and box with helmet" loading="lazy" src="../assets/img/caixa-versoes.jpg"/></figure>
-<div class="grid g4" style="margin-top:16px">
-<div class="card"><h3>🎒 24 h Go-Bag</h3><p>For a quick evacuation: water, flashlight, documents, medication, whistle, and power bank. Hang it by the door.</p></div>
-<div class="card"><h3>📦 Casa 72 h Caixa</h3><p>For staying isolated at home: food, water, radio, light, first aid, and supplies for your pets.</p></div>
-<div class="card"><h3>🛟 Flood Caixa</h3><p>Life jackets, flotation device, waterproof bag, rope, whistle, and waterproof flashlight.</p></div>
-<div class="card"><h3>🪖 Windstorm Caixa</h3><p>Helmets, heavy-duty gloves, tarp and straps to cover an exposed roof, nails, and tools.</p></div>
-</div>
-<div class="grid g2" style="margin-top:16px">
-<div class="card"><h3>🏭 How someone could actually make this</h3><ul>
-<li><strong>Assemble, don’t manufacture:</strong> all the items are already sold in Brazil. The product is the selection, the box, and the replacement service.</li>
-<li><strong>The money is in the subscription:</strong> water and food expire. Once a year, a replacement kit arrives at your home.</li>
-<li><strong>Certified items:</strong> a radio approved by Anatel, a life jacket approved by the Navy. No prescription medication.</li>
-<li><strong>Who buys:</strong> families, condominiums, companies for their employees, city governments, and insurers as policyholder gifts.</li>
-</ul></div>
-<div class="card"><h3>💰 What it might cost (our estimate)</h3><ul>
-<li>A hand-crank radio alone costs R$ 205 to R$ 551 at major online retailers.</li>
-<li>A Casa 72 h Caixa for 4 people could cost several hundred to a little over a thousand reais, depending on the items.</li>
-<li>The go-bag costs less. The Flood Caixa, with life jackets, costs the most.</li>
-</ul><p style="margin-top:10px"><strong>Want to put your own kit together today, without buying a ready-made box?</strong> The full list is in our <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" rel="noopener" target="_blank">Caminho Seguro (in Portuguese)</a> guide.</p></div>
-</div>
-</div></section>
-
-<section class="lanc" id="bunker"><div class="wrap">
-<div class="kick">Concept 2 · launch</div>
-<h2>The <span class="amb">Bunker</span> in your home: your bathroom could save your family</h2>
-<p class="sub">In the United States, a “safe room” isn’t underground. It’s an ordinary room, like a bathroom, closet, or pantry, built with reinforced concrete to withstand the house collapsing around it. On an ordinary day, it’s just a bathroom.</p>
-<figure class="big"><span class="selo">CONCEPT</span><img alt="Cutaway house as a tornado approaches, with the family sheltering in a concrete bathroom at the center" loading="lazy" src="../assets/img/bunker-corte.jpg"/><figcaption><b>At the center of the house, away from exterior walls.</b> Its own foundation, reinforced-concrete walls and slab, steel door.</figcaption></figure>
-<h3 style="margin:34px 0 4px;font-size:1.3rem">What construction could look like, step by step</h3>
-<ol class="steps">
-<li><b>Choose the right room.</b><span>On the ground floor, in the middle of the house, with no windows, near the bedrooms. In a place that does NOT flood: where it floods, the shelter goes upstairs.</span></li>
-<li><b>Its own foundation.</b><span>The shelter doesn’t rest on the house. It has its own concrete base, anchored to the ground so it won’t lift along with the rest of the house.</span></li>
-<li><b>Reinforced-concrete walls and ceiling.</b><span>Reinforced concrete designed by an engineer, including the slab (the concrete ceiling), which must withstand the roof and walls of the house collapsing onto it.</span></li>
-<li><b>The door, the weak point.</b><span>It must withstand flying timber hitting it like a projectile. No door tested for this is available here: that’s the first business gap.</span></li>
-<li><b>Air, light, and communication.</b><span>Protected air vent, battery-powered light, radio, water, and the 72 h Caixa inside.</span></li>
-<li><b>An engineer with an ART.</b><span>Thick walls aren’t enough. A structural engineer must calculate the design for the winds in your region.</span></li>
-</ol>
-<div class="grid g2" style="margin-top:12px">
-<figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Cutaway house with the ground floor flooded and the shelter upstairs" loading="lazy" src="../assets/img/bunker-elevado.jpg"/><figcaption><b>Where it floods, the shelter goes upstairs.</b> A reinforced room above, an interior staircase, and roof access for rescue.</figcaption></figure>
-<figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Small concrete shelter in the backyard with its steel door open" loading="lazy" src="../assets/img/bunker-quintal.jpg"/><figcaption><b>For an existing home:</b> a backyard shelter a few steps from the door. Never where floodwater reaches: in a flood zone, it becomes a basement.</figcaption></figure>
-</div>
-<div class="alerta">
-<h3>🇺🇸 It started as theory there, too</h3>
-<p>FEMA (the U.S. emergency management agency) published its first safe room guide for homes in 1998. Today, these rooms are designed for winds of 250 mph, about <strong>400 km/h</strong>. In Oklahoma, the state’s grant program has helped build more than <strong>6,000</strong> shelters, and SoonerSafe offers a lottery for up to US$ 3,000 per home. A basic shelter there costs US$ 3,000 to US$ 10,000. Brazil still has no shelter standard, tested door, or financing. This proposal aims to start that conversation.</p>
-<p class="fonte">Sources: FEMA P-320 (2014) and FEMA Safe Room; Oklahoma Emergency Management (SoonerSafe); cost estimates from Angi and State Farm.</p>
-</div>
-</div></section>
-
-<section class="lanc" id="cofre"><div class="wrap">
-<div class="kick">Concept 3 · launch</div>
-<h2>The <span class="amb">Survival Safe</span>: a shelter delivered ready to install by truck</h2>
-<p class="sub">For people who can’t tear up their home: a factory-built steel capsule delivered by truck and anchored to the garage floor or a slab in the yard, in one day. No construction, no dust.</p>
-<figure class="big"><span class="selo">CONCEPT</span><img alt="Truck unloading a steel capsule in a home garage" loading="lazy" src="../assets/img/cofre-entrega.jpg"/><figcaption><b>Installed in one day.</b> The capsule arrives ready to install and is anchored to the garage’s concrete base.</figcaption></figure>
-<div class="grid g2" style="margin-top:16px">
-<figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Inside the capsule, with seats, water, radio, and light" loading="lazy" src="../assets/img/cofre-interior.jpg"/><figcaption><b>Inside:</b> fold-down seats for 4, water, the 72 h Caixa, radio, LED light, and a protected air vent.</figcaption></figure>
-<figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Steel capsule intact in the yard after the storm, the family walking out hand in hand" loading="lazy" src="../assets/img/cofre-escombros.jpg"/><figcaption><b>The next day.</b> Roof tiles on the ground, branches everywhere. The safe still standing, and the whole family with it.</figcaption></figure>
-</div>
-<div class="grid g3" style="margin-top:16px">
-<div class="card"><h3>👨‍👩‍👧 Family Safe</h3><p>For 4 to 6 people. Fits in a parking space.</p></div>
-<div class="card"><h3>🏢 Condominium Safe</h3><p>For 20 or more, on the ground floor of apartment buildings and schools, with two exits.</p></div>
-<div class="card"><h3>🗄️ The home’s black box</h3><p>A small, waterproof and fireproof safe for documents, photos, hard drives, and medication. Things you can’t rebuild.</p></div>
-</div>
-<div class="card" style="margin-top:16px"><h3>🔧 What it would take to make this real</h3><ul>
-<li>Design and impact testing following U.S. shelter requirements (FEMA guides and standard ICC 500, which specify the wind and impacts it must withstand), carried out by an engineer with an ART.</li>
-<li>Anchoring designed for each floor: an unsecured safe can become a projectile.</li>
-<li>Liability insurance and careful claims. Saying “tornado-proof” without testing could violate the Consumer Protection Code.</li>
-<li>Never use in a flood zone: there, only an elevated shelter is suitable.</li>
-</ul></div>
-</div></section>
-
-<section id="casa"><div class="wrap">
-<span class="chip">Build back better</span>
-<h2>A home that can <span class="amb">withstand it</span></h2>
-<p class="sub">Anyone building, renovating, or rebuilding after a disaster can make a more resilient home through the same work. In most cases, it costs only a little more.</p>
-<div class="grid g2">
-<div class="card"><img alt="Cutaway detail of a roof tied down with straps to the foundation" class="img" loading="lazy" src="../assets/img/casa-telhado.jpg"/><h3>💨 Against wind: a tied-down roof</h3><ul>
-<li>Straps and metal connectors carry the force from the roof to the walls and from the walls to the foundation.</li>
-<li>A hip roof (sloping on all four sides) and short eaves (the part of the roof that extends beyond the wall): long eaves give the wind leverage.</li>
-<li>A reinforced garage door: when it gives way, wind enters and pushes the roof from the inside out.</li>
-<li>For downbursts and windstorms, the most common events, this measure saves the most homes for the money spent.</li>
-</ul></div>
-<div class="card"><img alt="Modern home built on stilts above the level of the last major flood" class="img" loading="lazy" src="../assets/img/casa-elevada.jpg"/><h3>🌊 Against water: a home that can get wet without being ruined</h3><ul>
-<li>A home on stilts (columns that raise the home), above the highest known flood level, with an open garage underneath.</li>
-<li>Downstairs, floors and walls that can get wet and dry: tile and cement plaster, no drywall.</li>
-<li>Electrical panel and outlets upstairs; a backwater valve in the sewer so water can’t come back through the drain.</li>
-<li>Keep expensive furniture and documents upstairs.</li>
-</ul></div>
-<div class="card"><h3>⛰️ On a hillside</h3><p>Start with water: gutters, channels, and drainage before any retaining wall. Never cut into the slope to make a bigger yard. Retaining walls require engineering calculations. And know when the answer is to move.</p></div>
-<div class="card"><h3>🧊 Hail and ⚡ lightning</h3><p>Use thicker roof tiles instead of thin ones, screens over skylights, and cover for the car. Install lightning protection according to standard NBR 5419 and ensure proper grounding.</p></div>
-</div>
-</div></section>
-
-<section id="central"><div class="wrap">
-<span class="chip">Bonus · concept</span>
-<h2>The <span class="amb">Central</span>: the alarm that wakes the house</h2>
-<div class="grid g2" style="align-items:center">
-<figure class="big rel" style="margin:0"><span class="selo">CONCEPT</span><img alt="Alert device on the wall with the emergency light on and a water sensor on the floor" loading="lazy" src="../assets/img/central.jpg"/></figure>
-<div>
-<p>A small device with its own battery, built with inexpensive, open boards that many people already use for home automation (ESP32 or Raspberry Pi). It combines official alerts, a water-level sensor on the floor, and power outage detection. At three in the morning, it sounds a siren, speaks aloud, and turns on the emergency light.</p>
-<ul class="mut" style="padding-left:20px">
-<li>Works without internet, using simple rules: if the water rises, the alarm sounds.</li>
-<li>Sends the family’s location to their contacts when there’s a signal.</li>
-<li>Honest limitation: no home sensor can predict a tornado. Official alerts come first.</li>
-</ul>
-</div>
-</div>
-</div></section>
-
-<section id="negocio"><div class="wrap">
-<span class="chip">The business case</span>
-<h2>A market that <span class="amb">doesn’t exist yet</span> in Brazil</h2>
-<p class="sub">In the U.S., shelters became a standard, an industry, a grant program, and a household feature. In Brazil, each line below represents a business waiting to start. These are our rough cost estimates, not market research.</p>
-<div class="tblwrap"><table class="tbl">
-<thead><tr><th>Product or service</th><th>Who buys</th><th>Estimated cost</th><th>What’s missing</th></tr></thead>
-<tbody>
-<tr><td>Survival kit + replacements</td><td>Families, condominiums, companies, city governments</td><td>Hundreds of reais + subscription</td><td>Brand, expiration date logistics</td></tr>
-<tr><td>Home black box</td><td>Families</td><td>Hundreds of reais</td><td>Water and fire testing</td></tr>
-<tr><td>Roof tie-down</td><td>Homeowners, rebuilding projects</td><td>Thousands of reais</td><td>Trained labor, qualified engineer</td></tr>
-<tr><td>Flood barrier for doors</td><td>Homes and businesses</td><td>Hundreds to thousands</td><td>On-site measurements, testing</td></tr>
-<tr><td>Alert Central</td><td>Homes, rural properties, companies</td><td>Hundreds of reais</td><td>Anatel approval when transmitting</td></tr>
-<tr><td>Integrated safe room</td><td>New homes and renovations</td><td>Tens of thousands</td><td>Standard, tested door, engineer</td></tr>
-<tr><td>Prefabricated safe</td><td>Existing homes, rural properties</td><td>Tens of thousands</td><td>Impact testing, insurance, financing</td></tr>
-<tr><td>Community shelter</td><td>Condominiums, schools, city governments</td><td>Hundreds of thousands</td><td>Public tender, design, standard</td></tr>
-<tr><td>Home risk inspection</td><td>Families, insurers, banks</td><td>Hundreds of reais</td><td>Standard method, engineer or geologist</td></tr>
-</tbody></table></div>
-<div class="linha">
-<div class="card"><h3>🇺🇸 How the U.S. did it</h3><ul class="tl" style="margin-top:12px;padding:0">
-<li><b>1998</b>FEMA publishes its first safe room guide for homes.</li>
-<li><b>2000s</b>Standard ICC 500 for tornado and hurricane shelters is created.</li>
-<li><b>Today</b>Public grants, thousands of shelters in Oklahoma, capsule factories, and tested doors.</li>
-</ul></div>
-<div class="card"><h3>🇧🇷 How Brazil could do it</h3><ul class="tl" style="margin-top:12px;padding:0">
-<li><b>Now</b>Identify each home’s risk and distribute the Caixa and tied-down roof systems: affordable and immediate measures.</li>
-<li><b>Next</b>Engineers and universities test doors and safe rooms, paving the way for a Brazilian standard.</li>
-<li><b>Finally</b>Financing and insurance for people who build for safety, and community shelters where risks are highest.</li>
-</ul></div>
-</div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-<span class="chip">Common questions</span>
-<h2>Before you <span class="amb">start building</span></h2>
-<div class="grid g2">
-<div class="card"><h3>Do you sell the Caixa, Bunker, or Safe?</h3><p>No. They’re concepts showing what’s possible and opening up a discussion. You can put together the Caixa today using the Caminho Seguro list.</p></div>
-<div class="card"><h3>Can I build the shelter myself?</h3><p>You shouldn’t. A poorly designed shelter creates a false sense of safety. A structural engineer must design it and issue an ART, taking your property into account.</p></div>
-<div class="card"><h3>What if I live in an area at risk of BOTH flooding AND windstorms?</h3><p>Then the shelter goes upstairs, never on the ground floor or in the basement. When in doubt: against water, go up; against wind, stay in the middle of the house, away from windows.</p></div>
-<div class="card"><h3>Should I open the windows during a tornado to relieve pressure?</h3><p>No. That’s a myth and wastes time. Go to the protected room and cover your head and neck.</p></div>
-<div class="card"><h3>Can I use this proposal to start a business?</h3><p>Yes: it’s open and free. You’re responsible for the technical and legal requirements of anything you sell.</p></div>
-<div class="card"><h3>Who do I call in an emergency?</h3><p>Fire Department <strong>193</strong>, Civil Defense <strong>199</strong>. Never cross moving water, on foot or in a vehicle.</p></div>
-</div>
-<p class="fecho" style="margin-top:40px">The house may collapse. <span class="amb">Your family doesn’t have to go down with it.</span></p>
-<p class="fonte" style="font-size:1rem">What about you: if the siren went off at three in the morning today, would everyone in your home know where to go? Free at https://linnoff88-dev.github.io/arckhe-casaresiliente, right on the internet.</p>
-</div></section>
-</main>
-
-<footer>
-<div class="wrap">
-<div class="pill">Open and free proposal</div><div class="pill">Concepts, not products</div><div class="pill">PT · EN · ES</div>
-<p style="margin-top:18px">Casa Resiliente · an ARCKHÉ AI proposal · educational material; does not replace an engineer or Civil Defense · product images are AI-generated concepts ·
-      <a href="https://github.com/linnoff88-dev/arckhe-casaresiliente">linnoff88-dev/casaresiliente</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente">ARCKHÉ AI</a></p>
-</div>
-</footer>
-<script>
-  (function(){
+Cite the source for every piece of information and say when you’re unsure. Remember that structural work requires an engineer.</pre> <p style="margin-top:10px"><button class="btn" id="copiarPedido">Copy the request</button></p></div> </div></section> <section id="quem"><div class="wrap"> <span class="chip">Who it’s for</span> <h2>What each person <span class="amb">gets from this proposal</span></h2> <div class="grid g4"> <div class="card"><img alt="Family in the kitchen checking a phone alert as rain falls outside the window" class="quem-img" loading="lazy" src="../assets/img/quem-familia.jpg"><h3>👨‍👩‍👧 Families</h3><p>Know your home’s risks, agree on what everyone will do, and get supplies ready. You can start without spending anything.</p></div> <div class="card"><img alt="Engineer and construction foreman reviewing plans for a reinforced room" class="quem-img" loading="lazy" src="../assets/img/quem-construtor.jpg"><h3>👷 Builders</h3><p>A new service: safe rooms, tied-down roofs, and elevated homes for new construction and renovations.</p></div> <div class="card"><img alt="Entrepreneur assembling survival kits in a workshop" class="quem-img" loading="lazy" src="../assets/img/quem-empreendedor.jpg"><h3>🚀 Entrepreneurs</h3><p>A market that doesn’t exist here yet: kits, safes, barriers, alerts, and risk inspections.</p></div> <div class="card"><img alt="Farmer watching a storm approach over a field" class="quem-img" loading="lazy" src="../assets/img/quem-rural.jpg"><h3>🌾 Rural residents</h3><p>Where help takes hours to arrive, having your own shelter, water, and backup power matters even more.</p></div> </div> </div></section> <section class="lanc" id="caixa"><div class="wrap"> <div class="kick">Concept 1 · launch</div> <h2>The <span class="amb">Caixa</span>: 72 hours of essentials, all in one box</h2> <p class="sub">After a disaster, it can take three days for help to arrive: roads are cut off, there’s no power or cell service. The Caixa holds everything your family needs during that time, ready in one place and replaced before it expires.</p> <figure class="big"><span class="selo">CONCEPT</span><img alt="Black survival kit with a yellow stripe on a pedestal, storm outside the window" loading="lazy" src="../assets/img/caixa-hero.jpg"><figcaption><b>The Casa 72 h Caixa.</b> Black, with a yellow stripe, waterproof, and with a handle. It stays near the door.</figcaption></figure> <div class="spec"> <div><b>72 h</b><span>for 4 people</span></div> <div><b>~4 L</b><span>of water per person per day, in a pack beside the box (about 48 L for 4 people)</span></div> <div><b>0</b><span>outlets: everything runs on batteries, a hand crank, or a power bank</span></div> <div><b>Once a year</b><span>replacements are delivered to your home</span></div> </div> <figure class="big"><span class="selo">CONCEPT</span><img alt="Exploded view of the open box with its contents floating around it" loading="lazy" src="../assets/img/caixa-explodida.jpg"><figcaption><b>What’s inside:</b> water, food, hand-crank radio, flashlight, helmet, first-aid supplies, power bank, whistle, gloves, emergency blanket, and a waterproof document pouch.</figcaption></figure> <h3 style="margin:34px 0 4px;font-size:1.3rem">Four versions, one for each risk</h3> <figure class="big"><span class="selo">CONCEPT</span><img alt="Four products from the same line: backpack, medium box, box with life vest, and box with helmet" loading="lazy" src="../assets/img/caixa-versoes.jpg"></figure> <div class="grid g4" style="margin-top:16px"> <div class="card"><h3>🎒 24 h Go-Bag</h3><p>For a quick evacuation: water, flashlight, documents, medication, whistle, and power bank. Hang it by the door.</p></div> <div class="card"><h3>📦 Casa 72 h Caixa</h3><p>For staying isolated at home: food, water, radio, light, first aid, and supplies for your pets.</p></div> <div class="card"><h3>🛟 Flood Caixa</h3><p>Life jackets, flotation device, waterproof bag, rope, whistle, and waterproof flashlight.</p></div> <div class="card"><h3>🪖 Windstorm Caixa</h3><p>Helmets, heavy-duty gloves, tarp and straps to cover an exposed roof, nails, and tools.</p></div> </div> <div class="grid g2" style="margin-top:16px"> <div class="card"><h3>🏭 How someone could actually make this</h3><ul> <li><strong>Assemble, don’t manufacture:</strong> all the items are already sold in Brazil. The product is the selection, the box, and the replacement service.</li> <li><strong>The money is in the subscription:</strong> water and food expire. Once a year, a replacement kit arrives at your home.</li> <li><strong>Certified items:</strong> a radio approved by Anatel, a life jacket approved by the Navy. No prescription medication.</li> <li><strong>Who buys:</strong> families, condominiums, companies for their employees, city governments, and insurers as policyholder gifts.</li> </ul></div> <div class="card"><h3>💰 What it might cost (our estimate)</h3><ul> <li>A hand-crank radio alone costs R$ 205 to R$ 551 at major online retailers.</li> <li>A Casa 72 h Caixa for 4 people could cost several hundred to a little over a thousand reais, depending on the items.</li> <li>The go-bag costs less. The Flood Caixa, with life jackets, costs the most.</li> </ul><p style="margin-top:10px"><strong>Want to put your own kit together today, without buying a ready-made box?</strong> The full list is in our <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/" rel="noopener" target="_blank">Caminho Seguro (in Portuguese)</a> guide.</p></div> </div> </div></section> <section class="lanc" id="bunker"><div class="wrap"> <div class="kick">Concept 2 · launch</div> <h2>The <span class="amb">Bunker</span> in your home: your bathroom could save your family</h2> <p class="sub">In the United States, a “safe room” isn’t underground. It’s an ordinary room, like a bathroom, closet, or pantry, built with reinforced concrete to withstand the house collapsing around it. On an ordinary day, it’s just a bathroom.</p> <figure class="big"><span class="selo">CONCEPT</span><img alt="Cutaway house as a tornado approaches, with the family sheltering in a concrete bathroom at the center" loading="lazy" src="../assets/img/bunker-corte.jpg"><figcaption><b>At the center of the house, away from exterior walls.</b> Its own foundation, reinforced-concrete walls and slab, steel door.</figcaption></figure> <h3 style="margin:34px 0 4px;font-size:1.3rem">What construction could look like, step by step</h3> <ol class="steps"> <li><b>Choose the right room.</b><span>On the ground floor, in the middle of the house, with no windows, near the bedrooms. In a place that does NOT flood: where it floods, the shelter goes upstairs.</span></li> <li><b>Its own foundation.</b><span>The shelter doesn’t rest on the house. It has its own concrete base, anchored to the ground so it won’t lift along with the rest of the house.</span></li> <li><b>Reinforced-concrete walls and ceiling.</b><span>Reinforced concrete designed by an engineer, including the slab (the concrete ceiling), which must withstand the roof and walls of the house collapsing onto it.</span></li> <li><b>The door, the weak point.</b><span>It must withstand flying timber hitting it like a projectile. No door tested for this is available here: that’s the first business gap.</span></li> <li><b>Air, light, and communication.</b><span>Protected air vent, battery-powered light, radio, water, and the 72 h Caixa inside.</span></li> <li><b>An engineer with an ART.</b><span>Thick walls aren’t enough. A structural engineer must calculate the design for the winds in your region.</span></li> </ol> <div class="grid g2" style="margin-top:12px"> <figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Cutaway house with the ground floor flooded and the shelter upstairs" loading="lazy" src="../assets/img/bunker-elevado.jpg"><figcaption><b>Where it floods, the shelter goes upstairs.</b> A reinforced room above, an interior staircase, and roof access for rescue.</figcaption></figure> <figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Small concrete shelter in the backyard with its steel door open" loading="lazy" src="../assets/img/bunker-quintal.jpg"><figcaption><b>For an existing home:</b> a backyard shelter a few steps from the door. Never where floodwater reaches: in a flood zone, it becomes a basement.</figcaption></figure> </div> <div class="alerta"> <h3>🇺🇸 It started as theory there, too</h3> <p>FEMA (the U.S. emergency management agency) published its first safe room guide for homes in 1998. Today, these rooms are designed for winds of 250 mph, about <strong>400 km/h</strong>. In Oklahoma, the state’s grant program has helped build more than <strong>6,000</strong> shelters, and SoonerSafe offers a lottery for up to US$ 3,000 per home. A basic shelter there costs US$ 3,000 to US$ 10,000. Brazil still has no shelter standard, tested door, or financing. This proposal aims to start that conversation.</p> <p class="fonte">Sources: FEMA P-320 (2014) and FEMA Safe Room; Oklahoma Emergency Management (SoonerSafe); cost estimates from Angi and State Farm.</p> </div> </div></section> <section class="lanc" id="cofre"><div class="wrap"> <div class="kick">Concept 3 · launch</div> <h2>The <span class="amb">Survival Safe</span>: a shelter delivered ready to install by truck</h2> <p class="sub">For people who can’t tear up their home: a factory-built steel capsule delivered by truck and anchored to the garage floor or a slab in the yard, in one day. No construction, no dust.</p> <figure class="big"><span class="selo">CONCEPT</span><img alt="Truck unloading a steel capsule in a home garage" loading="lazy" src="../assets/img/cofre-entrega.jpg"><figcaption><b>Installed in one day.</b> The capsule arrives ready to install and is anchored to the garage’s concrete base.</figcaption></figure> <div class="grid g2" style="margin-top:16px"> <figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Inside the capsule, with seats, water, radio, and light" loading="lazy" src="../assets/img/cofre-interior.jpg"><figcaption><b>Inside:</b> fold-down seats for 4, water, the 72 h Caixa, radio, LED light, and a protected air vent.</figcaption></figure> <figure class="big" style="margin:0"><span class="selo">CONCEPT</span><img alt="Steel capsule intact in the yard after the storm, the family walking out hand in hand" loading="lazy" src="../assets/img/cofre-escombros.jpg"><figcaption><b>The next day.</b> Roof tiles on the ground, branches everywhere. The safe still standing, and the whole family with it.</figcaption></figure> </div> <div class="grid g3" style="margin-top:16px"> <div class="card"><h3>👨‍👩‍👧 Family Safe</h3><p>For 4 to 6 people. Fits in a parking space.</p></div> <div class="card"><h3>🏢 Condominium Safe</h3><p>For 20 or more, on the ground floor of apartment buildings and schools, with two exits.</p></div> <div class="card"><h3>🗄️ The home’s black box</h3><p>A small, waterproof and fireproof safe for documents, photos, hard drives, and medication. Things you can’t rebuild.</p></div> </div> <div class="card" style="margin-top:16px"><h3>🔧 What it would take to make this real</h3><ul> <li>Design and impact testing following U.S. shelter requirements (FEMA guides and standard ICC 500, which specify the wind and impacts it must withstand), carried out by an engineer with an ART.</li> <li>Anchoring designed for each floor: an unsecured safe can become a projectile.</li> <li>Liability insurance and careful claims. Saying “tornado-proof” without testing could violate the Consumer Protection Code.</li> <li>Never use in a flood zone: there, only an elevated shelter is suitable.</li> </ul></div> </div></section> <section id="casa"><div class="wrap"> <span class="chip">Build back better</span> <h2>A home that can <span class="amb">withstand it</span></h2> <p class="sub">Anyone building, renovating, or rebuilding after a disaster can make a more resilient home through the same work. In most cases, it costs only a little more.</p> <div class="grid g2"> <div class="card"><img alt="Cutaway detail of a roof tied down with straps to the foundation" class="img" loading="lazy" src="../assets/img/casa-telhado.jpg"><h3>💨 Against wind: a tied-down roof</h3><ul> <li>Straps and metal connectors carry the force from the roof to the walls and from the walls to the foundation.</li> <li>A hip roof (sloping on all four sides) and short eaves (the part of the roof that extends beyond the wall): long eaves give the wind leverage.</li> <li>A reinforced garage door: when it gives way, wind enters and pushes the roof from the inside out.</li> <li>For downbursts and windstorms, the most common events, this measure saves the most homes for the money spent.</li> </ul></div> <div class="card"><img alt="Modern home built on stilts above the level of the last major flood" class="img" loading="lazy" src="../assets/img/casa-elevada.jpg"><h3>🌊 Against water: a home that can get wet without being ruined</h3><ul> <li>A home on stilts (columns that raise the home), above the highest known flood level, with an open garage underneath.</li> <li>Downstairs, floors and walls that can get wet and dry: tile and cement plaster, no drywall.</li> <li>Electrical panel and outlets upstairs; a backwater valve in the sewer so water can’t come back through the drain.</li> <li>Keep expensive furniture and documents upstairs.</li> </ul></div> <div class="card"><h3>⛰️ On a hillside</h3><p>Start with water: gutters, channels, and drainage before any retaining wall. Never cut into the slope to make a bigger yard. Retaining walls require engineering calculations. And know when the answer is to move.</p></div> <div class="card"><h3>🧊 Hail and ⚡ lightning</h3><p>Use thicker roof tiles instead of thin ones, screens over skylights, and cover for the car. Install lightning protection according to standard NBR 5419 and ensure proper grounding.</p></div> </div> </div></section> <section id="central"><div class="wrap"> <span class="chip">Bonus · concept</span> <h2>The <span class="amb">Central</span>: the alarm that wakes the house</h2> <div class="grid g2" style="align-items:center"> <figure class="big rel" style="margin:0"><span class="selo">CONCEPT</span><img alt="Alert device on the wall with the emergency light on and a water sensor on the floor" loading="lazy" src="../assets/img/central.jpg"></figure> <div> <p>A small device with its own battery, built with inexpensive, open boards that many people already use for home automation (ESP32 or Raspberry Pi). It combines official alerts, a water-level sensor on the floor, and power outage detection. At three in the morning, it sounds a siren, speaks aloud, and turns on the emergency light.</p> <ul class="mut" style="padding-left:20px"> <li>Works without internet, using simple rules: if the water rises, the alarm sounds.</li> <li>Sends the family’s location to their contacts when there’s a signal.</li> <li>Honest limitation: no home sensor can predict a tornado. Official alerts come first.</li> </ul> </div> </div> </div></section> <section id="negocio"><div class="wrap"> <span class="chip">The business case</span> <h2>A market that <span class="amb">doesn’t exist yet</span> in Brazil</h2> <p class="sub">In the U.S., shelters became a standard, an industry, a grant program, and a household feature. In Brazil, each line below represents a business waiting to start. These are our rough cost estimates, not market research.</p> <div class="tblwrap"><table class="tbl"> <thead><tr><th>Product or service</th><th>Who buys</th><th>Estimated cost</th><th>What’s missing</th></tr></thead> <tbody> <tr><td>Survival kit + replacements</td><td>Families, condominiums, companies, city governments</td><td>Hundreds of reais + subscription</td><td>Brand, expiration date logistics</td></tr> <tr><td>Home black box</td><td>Families</td><td>Hundreds of reais</td><td>Water and fire testing</td></tr> <tr><td>Roof tie-down</td><td>Homeowners, rebuilding projects</td><td>Thousands of reais</td><td>Trained labor, qualified engineer</td></tr> <tr><td>Flood barrier for doors</td><td>Homes and businesses</td><td>Hundreds to thousands</td><td>On-site measurements, testing</td></tr> <tr><td>Alert Central</td><td>Homes, rural properties, companies</td><td>Hundreds of reais</td><td>Anatel approval when transmitting</td></tr> <tr><td>Integrated safe room</td><td>New homes and renovations</td><td>Tens of thousands</td><td>Standard, tested door, engineer</td></tr> <tr><td>Prefabricated safe</td><td>Existing homes, rural properties</td><td>Tens of thousands</td><td>Impact testing, insurance, financing</td></tr> <tr><td>Community shelter</td><td>Condominiums, schools, city governments</td><td>Hundreds of thousands</td><td>Public tender, design, standard</td></tr> <tr><td>Home risk inspection</td><td>Families, insurers, banks</td><td>Hundreds of reais</td><td>Standard method, engineer or geologist</td></tr> </tbody></table></div> <div class="linha"> <div class="card"><h3>🇺🇸 How the U.S. did it</h3><ul class="tl" style="margin-top:12px;padding:0"> <li><b>1998</b>FEMA publishes its first safe room guide for homes.</li> <li><b>2000s</b>Standard ICC 500 for tornado and hurricane shelters is created.</li> <li><b>Today</b>Public grants, thousands of shelters in Oklahoma, capsule factories, and tested doors.</li> </ul></div> <div class="card"><h3>🇧🇷 How Brazil could do it</h3><ul class="tl" style="margin-top:12px;padding:0"> <li><b>Now</b>Identify each home’s risk and distribute the Caixa and tied-down roof systems: affordable and immediate measures.</li> <li><b>Next</b>Engineers and universities test doors and safe rooms, paving the way for a Brazilian standard.</li> <li><b>Finally</b>Financing and insurance for people who build for safety, and community shelters where risks are highest.</li> </ul></div> </div> </div></section> <section id="faq"><div class="wrap"> <span class="chip">Common questions</span> <h2>Before you <span class="amb">start building</span></h2> <div class="grid g2"> <div class="card"><h3>Do you sell the Caixa, Bunker, or Safe?</h3><p>No. They’re concepts showing what’s possible and opening up a discussion. You can put together the Caixa today using the Caminho Seguro list.</p></div> <div class="card"><h3>Can I build the shelter myself?</h3><p>You shouldn’t. A poorly designed shelter creates a false sense of safety. A structural engineer must design it and issue an ART, taking your property into account.</p></div> <div class="card"><h3>What if I live in an area at risk of BOTH flooding AND windstorms?</h3><p>Then the shelter goes upstairs, never on the ground floor or in the basement. When in doubt: against water, go up; against wind, stay in the middle of the house, away from windows.</p></div> <div class="card"><h3>Should I open the windows during a tornado to relieve pressure?</h3><p>No. That’s a myth and wastes time. Go to the protected room and cover your head and neck.</p></div> <div class="card"><h3>Can I use this proposal to start a business?</h3><p>Yes: it’s open and free. You’re responsible for the technical and legal requirements of anything you sell.</p></div> <div class="card"><h3>Who do I call in an emergency?</h3><p>Fire Department <strong>193</strong>, Civil Defense <strong>199</strong>. Never cross moving water, on foot or in a vehicle.</p></div> </div> <p class="fecho" style="margin-top:40px">The house may collapse. <span class="amb">Your family doesn’t have to go down with it.</span></p> <p class="fonte" style="font-size:1rem">What about you: if the siren went off at three in the morning today, would everyone in your home know where to go? Free at https://linnoff88-dev.github.io/arckhe-casaresiliente, right on the internet.</p> </div></section> </main> <footer> <div class="wrap"> <div class="pill">Open and free proposal</div><div class="pill">Concepts, not products</div><div class="pill">PT · EN · ES</div> <p style="margin-top:18px">Casa Resiliente · an Arckhé proposal · educational material; does not replace an engineer or Civil Defense · product images are AI-generated concepts · <a href="https://github.com/linnoff88-dev/arckhe-casaresiliente">linnoff88-dev/casaresiliente</a> · <a href="https://linnoff88-dev.github.io/arckhe-casaresiliente">Arckhé</a></p> </div> </footer> <script> (function(){
     var KEY='casaresiliente-theme';
     var b=document.body, t=document.getElementById('themeToggle');
     try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
@@ -484,7 +52,45 @@ Cite the source for every piece of information and say when you’re unsure. Rem
     bt.addEventListener('click',function(){
       try{ navigator.clipboard.writeText(tx.textContent).then(function(){ bt.textContent='✓'; setTimeout(function(){bt.textContent=orig;},2000); }); }catch(e){}
     });
-  })();
-</script>
-</body>
-</html>
+  })(); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html>

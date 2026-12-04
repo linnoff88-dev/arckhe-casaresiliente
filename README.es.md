@@ -1,6 +1,6 @@
 # Casa Resiliente
 
-[![Casa Resiliente: la casa se cayó, tú no](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/es/)
+[![Casa Resiliente: la casa se cayó, tú no](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/)](https://linnoff88-dev.github.io/arckhe-casaresiliente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
